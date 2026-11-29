@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -19,8 +19,7 @@
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-11-29T13:46:29.915663+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
@@ -38,38 +37,36 @@
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-11-29T15:26:44.336950+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
       "time_slot": "02:00 PM PKT",
       "category": "ٹیکنالوجی و سائنس",
       "format": "single",
-      "hook": "روس خلائی شعبے میں پاکستان کو تعاون کی پیشکش کیوں کر رہا ہے؟",
-      "text": "🚀 دلی کے ایوانوں میں کھلبلی: روس خلائی شعبے میں پاکستان کو تعاون کی پیشکش کیوں کر رہا ہے؟\n\n25 نومبر، 2026 کو خلائی سائنس کے شعبے میں پاکستان کے لیے ایک اہم دن قرار دیا جا رہا ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Technology #Science #Innovation",
+      "hook": "دو سروں والے بچھڑے کی پیدائش قدرت کا معجزہ یا جینیاتی خرابی",
+      "text": "🔬 سائنس اور ٹیکنالوجی کا نیا انقلاب: دو سروں والے بچھڑے کی پیدائش قدرت کا معجزہ یا جینیاتی خرابی\n\nانڈیا کی ریاست گجرات میں ایک بھینس نے ایسے بچھڑے کو جنم دیا ہے جس کا جسم تو ایک ہے لیکن اس کے دو سر ہیں۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Technology #Science #Innovation",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/ckz6qgql15w6o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/5cd2/live/e707d510-ea66-11f1-a828-d384c0290f6b.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cw782nxevm4go?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/aa45/live/e84a2d30-ea73-11f1-a094-5fdc692f3e33.png",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-3.jpg",
       "hashtags": [
         "#Technology",
         "#Science",
         "#Innovation"
       ],
-      "status": "posted",
-      "posted_at": "2026-11-29T17:34:09.061854+05:00"
+      "status": "ready"
     },
     {
       "id": "post-4",
       "time_slot": "05:30 PM PKT",
       "category": "کھیل و قومی ایتھلیٹس",
       "format": "single",
-      "hook": "ٹیم صرف ایسی پیشکش پر بیچیں گے جسے رد کرنا مشکل ہو",
-      "text": "🏏 کرکٹ کی دنیا میں دھماکہ: ٹیم صرف ایسی پیشکش پر بیچیں گے جسے رد کرنا مشکل ہو\n\nمالکان صرف ایسی غیر معمولی پیشکش کی صورت میں فرنچائز فروخت کرنے پر غور کریں گے جسے رد کرنا مشکل ہو۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
+      "hook": "ایشیا کپ رائزنگ سٹار فائنل",
+      "text": "🔥 کھیل کے میدان سے بڑی خبر: ایشیا کپ رائزنگ سٹار فائنل\n\nسری لنکا اے نے سنسنی خیز مقابلے کے بعد ایشیا کپ رائزنگ سٹار کے فائنل میں پاکستان شاہینز (پاکستان اے) کوایک وکٹ سے شکست دے کر ٹائٹل اپنے نام کر لیا ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c6z0ky22z2njo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/1867/live/06f35de0-eb11-11f1-874e-81d351dd336c.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cvglrn7npypyo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/676a/live/3aba4a50-ec1d-11f1-b11d-3991e70125bb.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-4.jpg",
       "hashtags": [
         "#Cricket",
@@ -83,11 +80,11 @@
       "time_slot": "08:15 PM PKT",
       "category": "خصوصی جائزہ و تجزیہ",
       "format": "single",
-      "hook": "ازدواجی ریپ کی وجہ سے جنوبی ایشیا میں لاکھوں بیویاں غیر محفوظ: تحقیق",
-      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: ازدواجی ریپ کی وجہ سے جنوبی ایشیا میں لاکھوں بیویاں غیر محفوظ: تحقیق\n\nنیپال اور بھوٹان نے ازدواجی ریپ کو جرم قرار دیا ہے، لیکن وہاں اس کے لیے نسبتاً کم سزائیں مقرر ہیں۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Exclusive #Investigation #Pakistan",
+      "hook": "برطانوی نوجوانوں میں کم ہوتا سیکس اور پورن ویڈیوز دیکھنے کا بڑھتا رجحان",
+      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: برطانوی نوجوانوں میں کم ہوتا سیکس اور پورن ویڈیوز دیکھنے کا بڑھتا رجحان\n\nتاہم اس عمر کے گروپ کے ایک تہائی افراد نے کبھی جنسی تعلق قائم نہیں کیا۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Exclusive #Investigation #Pakistan",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c9y7ryl1v00ko?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/2b15/live/1e1b2100-8200-11ef-a56e-130bd491f2ab.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/c6y4jr8jj9eno?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/1c04/live/270d0cc0-e8b4-11f1-99a1-253766e7ad8b.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-5.jpg",
       "hashtags": [
         "#Exclusive",
@@ -101,11 +98,11 @@
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "مال بردار جہاز ہائی جیک، سعودی عرب کا حوثیوں کے دو میزائل ناکام بنانے کا دعویٰ",
-      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: مال بردار جہاز ہائی جیک، سعودی عرب کا حوثیوں کے دو میزائل ناکام بنانے کا دعویٰ\n\nیمن اور سعودی عرب کے درمیان جاری کشیدگی ایک بار پھر شدت اختیار کر گئی ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
+      "hook": "پاکستانی خلاباز کا سفر، دلی کے لیے سیاسی اور سفارتی اشارہ ہے",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: پاکستانی خلاباز کا سفر، دلی کے لیے سیاسی اور سفارتی اشارہ ہے\n\nانڈین ٹی وی چینل ’این ڈی ٹی وی‘ نے اس پیش رفت کو ’ایک بڑا سفارتی اشارہ‘ کہا ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.co.uk/urdu/live/c6y49djxq9z8t?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/c83a/live/2354b750-eb33-11f1-99b6-a35a62fa4264.png",
+      "source_url": "https://www.bbc.com/urdu/articles/ck0jx4582jv7o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/d4a9/live/03f9aa70-e8e3-11f1-a3b9-79c60ec9ab33.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
@@ -119,12 +116,12 @@
       "time_slot": "11:15 PM PKT",
       "category": "تاریخ، ادب و مثبت فکر",
       "format": "single",
-      "hook": "افغانستان میں طالبان کے اقتدار نے دنیا بھر میں جہادی تحریکوں کو کیا نیا راستہ دکھایا؟",
-      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: افغانستان میں طالبان کے اقتدار نے دنیا بھر میں جہادی تحریکوں کو کیا نیا راستہ دکھایا؟\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
-      "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cq23jgjm7mygo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/ae31/live/2d66b8d0-e8d9-11f1-99a1-253766e7ad8b.jpg",
-      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-7.jpg",
+      "hook": "تاریخی پس منظر اور اخلاقی اقدار کا معاشرتی شعور میں کردار",
+      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: تاریخی پس منظر اور اخلاقی اقدار کا معاشرتی شعور میں کردار\n\nماضی کے تجربات سے سیکھ کر باوقار اور پرامن معاشرے کے قیام کی مشترکہ ذمہ داری ہم سب پر عائد ہوتی ہے۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
+      "source_name": "ڈیجیٹل ڈیسک",
+      "source_url": "https://www.dawnnews.tv",
+      "image_url": "",
+      "image_path": "",
       "hashtags": [
         "#History",
         "#Facts",
@@ -133,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-11-29T01:56:16.677060+05:00"
+  "email_sent_at": "2026-11-30T00:15:28.075439+05:00"
 }
