@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -19,38 +19,36 @@
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-11-30T16:38:42.014424+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
       "time_slot": "11:30 AM PKT",
       "category": "معیشت و فنانس",
       "format": "single",
-      "hook": "پاکستان کی معیشت اور تجارتی اعشاریوں میں اہم پیش رفت",
-      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: پاکستان کی معیشت اور تجارتی اعشاریوں میں اہم پیش رفت\n\nملکی برآمدات میں اضافہ اور صنعتی شعبے کے لیے نئے معاشی اقدامات حتمی مراحل میں داخل ہو چکے ہیں۔\n\n💬 کیا ملکی معیشت درست سمت میں جا رہی ہے یا بوجھ عوام پر ہی پڑے گا؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
-      "source_name": "ڈیجیٹل ڈیسک",
-      "source_url": "https://www.dawnnews.tv",
-      "image_url": "",
-      "image_path": "",
+      "hook": "ایک امریکی ڈالر کی قیمت 3 لاکھ تومان",
+      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: ایک امریکی ڈالر کی قیمت 3 لاکھ تومان\n\nایران میں ڈالر کی قیمت نئی ریکارڈ سطح پر پہنچ کر 3 لاکھ تومان ہو گئی ہے۔\n\n💬 کیا ملکی معیشت درست سمت میں جا رہی ہے یا بوجھ عوام پر ہی پڑے گا؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
+      "source_name": "بی بی سی اردو",
+      "source_url": "https://www.bbc.com/urdu/articles/cmd61750eee9o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/3736/live/2edfcd90-ebf5-11f1-a13d-afbe46c7013a.jpg",
+      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-2.jpg",
       "hashtags": [
         "#Economy",
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-11-30T19:26:51.964666+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
       "time_slot": "02:00 PM PKT",
       "category": "ٹیکنالوجی و سائنس",
       "format": "single",
-      "hook": "دو سروں والے بچھڑے کی پیدائش قدرت کا معجزہ یا جینیاتی خرابی",
-      "text": "🔬 سائنس اور ٹیکنالوجی کا نیا انقلاب: دو سروں والے بچھڑے کی پیدائش قدرت کا معجزہ یا جینیاتی خرابی\n\nانڈیا کی ریاست گجرات میں ایک بھینس نے ایسے بچھڑے کو جنم دیا ہے جس کا جسم تو ایک ہے لیکن اس کے دو سر ہیں۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Technology #Science #Innovation",
+      "hook": "روسی حکومت نے پاکستان کے ساتھ خلائی شراکت کے منصوبے کی منظوری دے دی",
+      "text": "🚀 دلی کے ایوانوں میں کھلبلی: روسی حکومت نے پاکستان کے ساتھ خلائی شراکت کے منصوبے کی منظوری دے دی\n\n💬 کیا پاکستان اب اسپیس ٹیکنالوجی میں خطے کا لیڈر بن رہا ہے؟ اپنی رائے دیں!\n\n#Technology #Science #Innovation",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cw782nxevm4go?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/aa45/live/e84a2d30-ea73-11f1-a094-5fdc692f3e33.png",
+      "source_url": "https://www.bbc.com/urdu/articles/ckz6qgql15w6o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/5cd2/live/e707d510-ea66-11f1-a828-d384c0290f6b.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-3.jpg",
       "hashtags": [
         "#Technology",
@@ -64,12 +62,12 @@
       "time_slot": "05:30 PM PKT",
       "category": "کھیل و قومی ایتھلیٹس",
       "format": "single",
-      "hook": "ایشیا کپ رائزنگ سٹار فائنل",
-      "text": "🔥 کھیل کے میدان سے بڑی خبر: ایشیا کپ رائزنگ سٹار فائنل\n\nسری لنکا اے نے سنسنی خیز مقابلے کے بعد ایشیا کپ رائزنگ سٹار کے فائنل میں پاکستان شاہینز (پاکستان اے) کوایک وکٹ سے شکست دے کر ٹائٹل اپنے نام کر لیا ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
-      "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cvglrn7npypyo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/676a/live/3aba4a50-ec1d-11f1-b11d-3991e70125bb.jpg",
-      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-4.jpg",
+      "hook": "کھیلوں کے میدان سے اہم اپ ڈیٹ: قومی کھلاڑیوں کی کارکردگی کا جائزہ",
+      "text": "🔥 کھیل کے میدان سے بڑی خبر: کھیلوں کے میدان سے اہم اپ ڈیٹ: قومی کھلاڑیوں کی کارکردگی کا جائزہ\n\nکھلاڑیوں کے لیے بین الاقوامی سطح پر مسابقتی مواقع اور آئندہ میچز کے لیے خصوصی حکمت عملی تیار کر لی گئی ہے۔\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
+      "source_name": "ڈیجیٹل ڈیسک",
+      "source_url": "https://www.dawnnews.tv",
+      "image_url": "",
+      "image_path": "",
       "hashtags": [
         "#Cricket",
         "#PSL",
@@ -82,12 +80,12 @@
       "time_slot": "08:15 PM PKT",
       "category": "خصوصی جائزہ و تجزیہ",
       "format": "single",
-      "hook": "برطانوی نوجوانوں میں کم ہوتا سیکس اور پورن ویڈیوز دیکھنے کا بڑھتا رجحان",
-      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: برطانوی نوجوانوں میں کم ہوتا سیکس اور پورن ویڈیوز دیکھنے کا بڑھتا رجحان\n\nتاہم اس عمر کے گروپ کے ایک تہائی افراد نے کبھی جنسی تعلق قائم نہیں کیا۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Exclusive #Investigation #Pakistan",
-      "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c6y4jr8jj9eno?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/1c04/live/270d0cc0-e8b4-11f1-99a1-253766e7ad8b.jpg",
-      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-5.jpg",
+      "hook": "قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ",
+      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ\n\nخطے کے بدلتے ہوئے حالات اور اندرونی چیلنجز کے پیش نظر جامع حکمت عملی ناگزیر قرار دی گئی ہے۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
+      "source_name": "ڈیجیٹل ڈیسک",
+      "source_url": "https://www.dawnnews.tv",
+      "image_url": "",
+      "image_path": "",
       "hashtags": [
         "#Exclusive",
         "#Investigation",
@@ -100,11 +98,11 @@
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "پاکستانی خلاباز کا سفر، دلی کے لیے سیاسی اور سفارتی اشارہ ہے",
-      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: پاکستانی خلاباز کا سفر، دلی کے لیے سیاسی اور سفارتی اشارہ ہے\n\nانڈین ٹی وی چینل ’این ڈی ٹی وی‘ نے اس پیش رفت کو ’ایک بڑا سفارتی اشارہ‘ کہا ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
+      "hook": "حوثیوں کا سعودی تنصیبات پر حملوں کا دعویٰ، نجی گیس سٹیشن پر معمولی آگ لگ لگی",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: حوثیوں کا سعودی تنصیبات پر حملوں کا دعویٰ، نجی گیس سٹیشن پر معمولی آگ لگ لگی\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/ck0jx4582jv7o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/d4a9/live/03f9aa70-e8e3-11f1-a3b9-79c60ec9ab33.jpg",
+      "source_url": "https://www.bbc.co.uk/urdu/live/ck9d765dg1w5t?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/cf72/live/c99975a0-ecfb-11f1-a094-5fdc692f3e33.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
@@ -118,12 +116,12 @@
       "time_slot": "11:15 PM PKT",
       "category": "تاریخ، ادب و مثبت فکر",
       "format": "single",
-      "hook": "تاریخی پس منظر اور اخلاقی اقدار کا معاشرتی شعور میں کردار",
-      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: تاریخی پس منظر اور اخلاقی اقدار کا معاشرتی شعور میں کردار\n\nماضی کے تجربات سے سیکھ کر باوقار اور پرامن معاشرے کے قیام کی مشترکہ ذمہ داری ہم سب پر عائد ہوتی ہے۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
-      "source_name": "ڈیجیٹل ڈیسک",
-      "source_url": "https://www.dawnnews.tv",
-      "image_url": "",
-      "image_path": "",
+      "hook": "پاکستانی فوجی دستے کی سعودی عرب روانگی پر عرب دنیا میں کیا کہا جا رہا ہے؟",
+      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: پاکستانی فوجی دستے کی سعودی عرب روانگی پر عرب دنیا میں کیا کہا جا رہا ہے؟\n\nسعودی عرب کو مزید پاکستانی فوجی دستے بھیجے جانے کے فیصلے پر سوشل میڈیا پر بھی بحث جاری ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#History #Facts #Inspiration",
+      "source_name": "بی بی سی اردو",
+      "source_url": "https://www.bbc.com/urdu/articles/c94gn51j6d33o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/2648/live/79cc2560-ebeb-11f1-a13d-afbe46c7013a.jpg",
+      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-7.jpg",
       "hashtags": [
         "#History",
         "#Facts",
@@ -132,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-11-30T00:15:28.075439+05:00"
+  "email_sent_at": "2026-12-01T07:08:46.448664+05:00"
 }
