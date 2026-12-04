@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -8,49 +8,47 @@
       "time_slot": "08:30 AM PKT",
       "category": "قومی و ریاستی امور",
       "format": "single",
-      "hook": "اسلام آباد میں 22 سالہ لاریب کی لاش کا معمہ",
-      "text": "⚠️ افسوسناک خبر: اسلام آباد میں 22 سالہ لاریب کی لاش کا معمہ\n\nپانچ نومبر کی علی الصبح اسلام آباد پولیس کو ایک شہری کی جانب سے موصول ہونے والی کال پریشان کُن تھی۔\n\nانا للہ وانا الیہ راجعون۔ اللہ تعالیٰ مرحومین کے درجات بلند فرمائے۔\n\n#BreakingNews #Pakistan #Trending",
+      "hook": "ثقافت کو سیاست کی نذر نہیں کیا جانا چاہیے",
+      "text": "📢 اہم قومی پیش رفت: ثقافت کو سیاست کی نذر نہیں کیا جانا چاہیے\n\nاُن کا کہنا تھا کہ یہ بدقسمتی کی بات ہے کہ ’درِ نجات‘ کی مقبولیت کے بعد انڈیا میں اس کی نجی نمائشیں (پرائیویٹ سکریننگز) منسوخ کی جا رہی ہیں۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cq39gpkvmjvlo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/9e3e/live/5b3fb400-ed89-11f1-97fd-45a1fb62e199.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cmedq66l1dqvo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/b948/live/2b2be8d0-efd0-11f1-99a1-253766e7ad8b.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-1.jpg",
       "hashtags": [
         "#BreakingNews",
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-04T14:42:49.316964+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
       "time_slot": "11:30 AM PKT",
       "category": "معیشت و فنانس",
       "format": "single",
-      "hook": "اے آئی نے ریاضی کا 167 سال پرانا معمہ حل کر دیا مگر اب 10 لاکھ ڈالر انعام کس کو ملے",
-      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: اے آئی نے ریاضی کا 167 سال پرانا معمہ حل کر دیا مگر اب 10 لاکھ ڈالر انعام کس کو ملے\n\nیہ پیش رفت ریاضی کے شعبے میں اے آئی کے استعمال کی اب تک کی سب سے نمایاں مثال ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
+      "hook": "نیشنل بینک میں 1.5 کروڑ کی ڈکیتی کے کیس میں نامزد کالعدم ٹی ٹی پی کمانڈر کاظم کون ہے؟",
+      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: نیشنل بینک میں 1.5 کروڑ کی ڈکیتی کے کیس میں نامزد کالعدم ٹی ٹی پی کمانڈر کاظم کون ہے؟\n\nگارڈ اپنے دوسرے ہاتھ سے بینک کے دروازے کو مضبوطی سے پکڑ لیتا ہے اور مزاحمت کرتا ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c6y4jx22vzpjo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/fde7/live/8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/crwy48n51npqo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/2d7d/live/57cdd4e0-eff1-11f1-94e8-f5fc2bd6120d.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-2.jpg",
       "hashtags": [
         "#Economy",
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-04T16:16:24.478702+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
       "time_slot": "02:00 PM PKT",
       "category": "ٹیکنالوجی و سائنس",
       "format": "single",
-      "hook": "پاکستان کی اہمیت اور عمران خان کا ذکر",
-      "text": "🔬 سائنس اور ٹیکنالوجی کا نیا انقلاب: پاکستان کی اہمیت اور عمران خان کا ذکر\n\nباہر بہت سردی تھی، لیکن آپ کے پُر تپاک استقبال نے ہمارے دلوں کو گرما دیا۔\n\n💬 کیا آپ روزمرہ زندگی میں اس جدید ٹیکنالوجی سے فائدہ اٹھاتے ہیں؟ کمنٹ کریں!\n\n#Technology #Science #Innovation",
+      "hook": "اے آئی کا استعمال مہنگا پڑ گیا",
+      "text": "🔬 سائنس اور ٹیکنالوجی کا نیا انقلاب: اے آئی کا استعمال مہنگا پڑ گیا\n\nان اہلکاروں پر الزام ہے کہ انھوں نے یونیورسٹی کے کلینڈر میں سابق وزیرِ اعظم خالدہ ضیا کو شیخ حسینہ کی والدہ کے طور پر دکھایا تھا۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Technology #Science #Innovation",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c6y80jr39m1jo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/26ef/live/6a979770-ee50-11f1-b874-cd6f22e3a956.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cmy49qwq5dv9o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/478e/live/89ec4a50-efb1-11f1-99a1-253766e7ad8b.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-3.jpg",
       "hashtags": [
         "#Technology",
@@ -64,12 +62,12 @@
       "time_slot": "05:30 PM PKT",
       "category": "کھیل و قومی ایتھلیٹس",
       "format": "single",
-      "hook": "کھیلوں کے میدان سے اہم اپ ڈیٹ: قومی کھلاڑیوں کی کارکردگی کا جائزہ",
-      "text": "🔥 کھیل کے میدان سے بڑی خبر: کھیلوں کے میدان سے اہم اپ ڈیٹ: قومی کھلاڑیوں کی کارکردگی کا جائزہ\n\nکھلاڑیوں کے لیے بین الاقوامی سطح پر مسابقتی مواقع اور آئندہ میچز کے لیے خصوصی حکمت عملی تیار کر لی گئی ہے۔\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
-      "source_name": "ڈیجیٹل ڈیسک",
-      "source_url": "https://www.dawnnews.tv",
-      "image_url": "",
-      "image_path": "",
+      "hook": "انڈیا میں ورلڈ کپ نہیں کھیلا تو پھر لیگ کیوں؟",
+      "text": "🔥 کھیل کے میدان سے بڑی خبر: انڈیا میں ورلڈ کپ نہیں کھیلا تو پھر لیگ کیوں؟\n\nبنگلہ دیش کے 12 کھلاڑیوں نے آئی ہی ایل کے اگلے سیزن میں شمولیت کے لیے رجسٹریشن کروائی تھی۔\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
+      "source_name": "بی بی سی اردو",
+      "source_url": "https://www.bbc.com/urdu/articles/cwkgmk3y3zk0o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/c84d/live/64f41f40-efdc-11f1-a14b-41252eb5a417.jpg",
+      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-4.jpg",
       "hashtags": [
         "#Cricket",
         "#PSL",
@@ -100,11 +98,11 @@
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "سعودی عرب میں شامی بحریہ کے کمانڈر سمیت چار افسران کی ہلاکت",
-      "text": "⚠️ افسوسناک خبر: سعودی عرب میں شامی بحریہ کے کمانڈر سمیت چار افسران کی ہلاکت\n\nان کے مطابق دونوں کے درمیان تعلق 2024 کی دوسری ششماہی میں شروع ہوا اور 2025 کے اواخر یا 2026 کے آغاز میں ختم ہو گیا تھا۔\n\nانا للہ وانا الیہ راجعون۔\n\n#WorldNews #Geopolitics #Global",
+      "hook": "امریکہ کے ساتھ مذاکرات جاری رکھنے کو تیار ہیں",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: امریکہ کے ساتھ مذاکرات جاری رکھنے کو تیار ہیں\n\nپاکستان ایران اور امریکہ کے درمیان سفارتی رابطوں میں اہم کردار ادا کرنے والے ممالک میں شمار کیا جاتا ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.co.uk/urdu/live/cqm2l1vkydwdt?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b58e/live/44c3f6e0-ef33-11f1-99a1-253766e7ad8b.png",
+      "source_url": "https://www.bbc.co.uk/urdu/live/c8y5x9g5kz20t?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/883d/live/60a3cf90-efea-11f1-94e8-f5fc2bd6120d.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
@@ -118,12 +116,12 @@
       "time_slot": "11:15 PM PKT",
       "category": "تاریخ، ادب و مثبت فکر",
       "format": "single",
-      "hook": "الجزائر سے مسلم دنیا میں تیزی سے پھیلتی تحریک کچھ ملکوں میں متنازع کیوں ہوئی؟",
-      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: الجزائر سے مسلم دنیا میں تیزی سے پھیلتی تحریک کچھ ملکوں میں متنازع کیوں ہوئی؟\n\nالجزائر سے شروع ہونے والی رجال الفجر تحریک تیزی سے پوری مسلم دنیا میں پھیلی ہے۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
-      "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cmj6l909j55no?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/c1e6/live/8b0f2520-ee61-11f1-b48a-a788ca38e8ae.jpg",
-      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-7.jpg",
+      "hook": "تاریخی پس منظر اور اخلاقی اقدار کا معاشرتی شعور میں کردار",
+      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: تاریخی پس منظر اور اخلاقی اقدار کا معاشرتی شعور میں کردار\n\nماضی کے تجربات سے سیکھ کر باوقار اور پرامن معاشرے کے قیام کی مشترکہ ذمہ داری ہم سب پر عائد ہوتی ہے۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
+      "source_name": "ڈیجیٹل ڈیسک",
+      "source_url": "https://www.dawnnews.tv",
+      "image_url": "",
+      "image_path": "",
       "hashtags": [
         "#History",
         "#Facts",
@@ -132,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-04T02:55:12.924724+05:00"
+  "email_sent_at": "2026-12-05T00:06:07.600838+05:00"
 }
