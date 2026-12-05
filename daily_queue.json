@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -8,50 +8,48 @@
       "time_slot": "08:30 AM PKT",
       "category": "قومی و ریاستی امور",
       "format": "single",
-      "hook": "ثقافت کو سیاست کی نذر نہیں کیا جانا چاہیے",
-      "text": "📢 اہم قومی پیش رفت: ثقافت کو سیاست کی نذر نہیں کیا جانا چاہیے\n\nاُن کا کہنا تھا کہ یہ بدقسمتی کی بات ہے کہ ’درِ نجات‘ کی مقبولیت کے بعد انڈیا میں اس کی نجی نمائشیں (پرائیویٹ سکریننگز) منسوخ کی جا رہی ہیں۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
+      "hook": "ڈی ایچ اے کراچی کو ٹیکس استثنیٰ دیے جانے کا عدالتی فیصلہ معطل",
+      "text": "🚨 بڑا سیاسی زلزلہ: ڈی ایچ اے کراچی کو ٹیکس استثنیٰ دیے جانے کا عدالتی فیصلہ معطل\n\nجمعے کے روز ہونے والی سماعت کے دوران ایف بی آر کی جانب سے ایڈووکیٹ حافظ احسان احمد کھوکھر عدالت میں پیش ہوئے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cmedq66l1dqvo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/b948/live/2b2be8d0-efd0-11f1-99a1-253766e7ad8b.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cq4gn51mg835o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/b974/live/8aac32c0-f010-11f1-b798-c3540079c0bd.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-1.jpg",
       "hashtags": [
         "#BreakingNews",
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-05T15:44:12.820622+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
       "time_slot": "11:30 AM PKT",
       "category": "معیشت و فنانس",
       "format": "single",
-      "hook": "نیشنل بینک میں 1.5 کروڑ کی ڈکیتی کے کیس میں نامزد کالعدم ٹی ٹی پی کمانڈر کاظم کون ہے؟",
-      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: نیشنل بینک میں 1.5 کروڑ کی ڈکیتی کے کیس میں نامزد کالعدم ٹی ٹی پی کمانڈر کاظم کون ہے؟\n\nگارڈ اپنے دوسرے ہاتھ سے بینک کے دروازے کو مضبوطی سے پکڑ لیتا ہے اور مزاحمت کرتا ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
+      "hook": "بلوچستان کے صحرائی قصبے ریکوڈک میں اربوں ڈالر مالیت کے سونے اور تانبے کی کان کُنی",
+      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: بلوچستان کے صحرائی قصبے ریکوڈک میں اربوں ڈالر مالیت کے سونے اور تانبے کی کان کُنی\n\nان میں سے کئی معدنیات کو سٹریٹجک اہمیت حاصل ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/crwy48n51npqo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/2d7d/live/57cdd4e0-eff1-11f1-94e8-f5fc2bd6120d.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/c60rkjvy7wxeo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4e08/live/edc33dc0-f0ad-11f1-bc8d-79584d2d9d2b.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-2.jpg",
       "hashtags": [
         "#Economy",
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-05T16:10:28.171537+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
       "time_slot": "02:00 PM PKT",
       "category": "ٹیکنالوجی و سائنس",
       "format": "single",
-      "hook": "اے آئی کا استعمال مہنگا پڑ گیا",
-      "text": "🔬 سائنس اور ٹیکنالوجی کا نیا انقلاب: اے آئی کا استعمال مہنگا پڑ گیا\n\nان اہلکاروں پر الزام ہے کہ انھوں نے یونیورسٹی کے کلینڈر میں سابق وزیرِ اعظم خالدہ ضیا کو شیخ حسینہ کی والدہ کے طور پر دکھایا تھا۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Technology #Science #Innovation",
-      "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cmy49qwq5dv9o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/478e/live/89ec4a50-efb1-11f1-99a1-253766e7ad8b.jpg",
-      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-3.jpg",
+      "hook": "جدید ڈیجیٹل دور کے تقاضے اور سائنسی ایجادات کا دائرہ کار وسیع",
+      "text": "🔬 سائنس اور ٹیکنالوجی کا نیا انقلاب: جدید ڈیجیٹل دور کے تقاضے اور سائنسی ایجادات کا دائرہ کار وسیع\n\nمعلومات تک فوری رسائی اور جدید ٹیکنالوجی کے استعمال سے روزمرہ زندگی کے مختلف شعبوں میں انقلابی تبدیلیاں آ رہی ہیں۔\n\n💬 کیا آپ روزمرہ زندگی میں اس جدید ٹیکنالوجی سے فائدہ اٹھاتے ہیں؟ کمنٹ کریں!\n\n#Technology #Science #Innovation",
+      "source_name": "ڈیجیٹل ڈیسک",
+      "source_url": "https://www.dawnnews.tv",
+      "image_url": "",
+      "image_path": "",
       "hashtags": [
         "#Technology",
         "#Science",
@@ -100,11 +98,11 @@
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "امریکہ کے ساتھ مذاکرات جاری رکھنے کو تیار ہیں",
-      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: امریکہ کے ساتھ مذاکرات جاری رکھنے کو تیار ہیں\n\nپاکستان ایران اور امریکہ کے درمیان سفارتی رابطوں میں اہم کردار ادا کرنے والے ممالک میں شمار کیا جاتا ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
+      "hook": "ٹرمپ کے قومی سلامتی کے مشیر کو انتہائی خفیہ معلومات بیوی اور بیٹی کو بھیجنے کے جرم",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: ٹرمپ کے قومی سلامتی کے مشیر کو انتہائی خفیہ معلومات بیوی اور بیٹی کو بھیجنے کے جرم\n\nبولٹن نے اپنے عمل پر معذرت بھی کی ہے۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.co.uk/urdu/live/c8y5x9g5kz20t?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/883d/live/60a3cf90-efea-11f1-94e8-f5fc2bd6120d.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cmvg23p1lpgdo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4a31/live/14f59ad0-f056-11f1-99b6-a35a62fa4264.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
@@ -132,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-05T00:06:07.600838+05:00"
+  "email_sent_at": "2026-12-06T00:16:21.996558+05:00"
 }
