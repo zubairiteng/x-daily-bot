@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -8,38 +8,36 @@
       "time_slot": "08:30 AM PKT",
       "category": "قومی و ریاستی امور",
       "format": "single",
-      "hook": "ڈی ایچ اے کراچی کو ٹیکس استثنیٰ دیے جانے کا عدالتی فیصلہ معطل",
-      "text": "🚨 بڑا سیاسی زلزلہ: ڈی ایچ اے کراچی کو ٹیکس استثنیٰ دیے جانے کا عدالتی فیصلہ معطل\n\nجمعے کے روز ہونے والی سماعت کے دوران ایف بی آر کی جانب سے ایڈووکیٹ حافظ احسان احمد کھوکھر عدالت میں پیش ہوئے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
+      "hook": "ریکوڈک حملہ: تین غیرملکیوں سمیت نو ہلاک، آسٹریلوی وزیرِاعظم کی مذمت",
+      "text": "⚠️ افسوسناک خبر: ریکوڈک حملہ: تین غیرملکیوں سمیت نو ہلاک، آسٹریلوی وزیرِاعظم کی مذمت\n\nادھر بیرک مائننگ کارپوریشن نے ایک بیان میں اس منصوبے پر جاری کام معطل کرنے کا اعلان کر دیا ہے۔\n\nانا للہ وانا الیہ راجعون۔\n\n#BreakingNews #Pakistan #Trending",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cq4gn51mg835o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/b974/live/8aac32c0-f010-11f1-b798-c3540079c0bd.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cv36g3e16w7yo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/a084/live/dd278540-f0ce-11f1-9105-71ad8febac3b.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-1.jpg",
       "hashtags": [
         "#BreakingNews",
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-06T14:28:07.928637+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
       "time_slot": "11:30 AM PKT",
       "category": "معیشت و فنانس",
       "format": "single",
-      "hook": "بلوچستان کے صحرائی قصبے ریکوڈک میں اربوں ڈالر مالیت کے سونے اور تانبے کی کان کُنی",
-      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: بلوچستان کے صحرائی قصبے ریکوڈک میں اربوں ڈالر مالیت کے سونے اور تانبے کی کان کُنی\n\nان میں سے کئی معدنیات کو سٹریٹجک اہمیت حاصل ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
+      "hook": "سات بار آسمانی بجلی کا نشانہ بننے والا شخص، جو ہر بار بچ گیا",
+      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: سات بار آسمانی بجلی کا نشانہ بننے والا شخص، جو ہر بار بچ گیا\n\nیہ علاقہ پہاڑی اور گھنے جنگلات پر مشتمل ہے۔\n\n💬 کیا ملکی معیشت درست سمت میں جا رہی ہے یا بوجھ عوام پر ہی پڑے گا؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c60rkjvy7wxeo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4e08/live/edc33dc0-f0ad-11f1-bc8d-79584d2d9d2b.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cwm2mrd0jzy6o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4af2/live/357e3810-f12e-11f1-a094-5fdc692f3e33.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-2.jpg",
       "hashtags": [
         "#Economy",
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-06T15:25:21.032885+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
@@ -57,27 +55,25 @@
         "#Science",
         "#Innovation"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-06T17:49:06.514422+05:00"
+      "status": "ready"
     },
     {
       "id": "post-4",
       "time_slot": "05:30 PM PKT",
       "category": "کھیل و قومی ایتھلیٹس",
       "format": "single",
-      "hook": "انڈیا میں ورلڈ کپ نہیں کھیلا تو پھر لیگ کیوں؟",
-      "text": "🔥 کھیل کے میدان سے بڑی خبر: انڈیا میں ورلڈ کپ نہیں کھیلا تو پھر لیگ کیوں؟\n\nبنگلہ دیش کے 12 کھلاڑیوں نے آئی ہی ایل کے اگلے سیزن میں شمولیت کے لیے رجسٹریشن کروائی تھی۔\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
-      "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cwkgmk3y3zk0o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/c84d/live/64f41f40-efdc-11f1-a14b-41252eb5a417.jpg",
-      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-4.jpg",
+      "hook": "کھیلوں کے میدان سے اہم اپ ڈیٹ: قومی کھلاڑیوں کی کارکردگی کا جائزہ",
+      "text": "🔥 کھیل کے میدان سے بڑی خبر: کھیلوں کے میدان سے اہم اپ ڈیٹ: قومی کھلاڑیوں کی کارکردگی کا جائزہ\n\nکھلاڑیوں کے لیے بین الاقوامی سطح پر مسابقتی مواقع اور آئندہ میچز کے لیے خصوصی حکمت عملی تیار کر لی گئی ہے۔\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
+      "source_name": "ڈیجیٹل ڈیسک",
+      "source_url": "https://www.dawnnews.tv",
+      "image_url": "",
+      "image_path": "",
       "hashtags": [
         "#Cricket",
         "#PSL",
         "#PakistanCricket"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-06T20:49:05.676501+05:00"
+      "status": "ready"
     },
     {
       "id": "post-5",
@@ -95,19 +91,18 @@
         "#Investigation",
         "#Pakistan"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-06T23:15:11.005171+05:00"
+      "status": "ready"
     },
     {
       "id": "post-6",
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "ٹرمپ کے قومی سلامتی کے مشیر کو انتہائی خفیہ معلومات بیوی اور بیٹی کو بھیجنے کے جرم",
-      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: ٹرمپ کے قومی سلامتی کے مشیر کو انتہائی خفیہ معلومات بیوی اور بیٹی کو بھیجنے کے جرم\n\nبولٹن نے اپنے عمل پر معذرت بھی کی ہے۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
+      "hook": "فون سے الیکٹرک گاڑی تک: دنیا کو چلانے والی نایاب دھاتوں پر چین کا بڑھتا ہوا کنٹرول",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: فون سے الیکٹرک گاڑی تک: دنیا کو چلانے والی نایاب دھاتوں پر چین کا بڑھتا ہوا کنٹرول\n\nامریکہ کے ذخائر 20 لاکھ ٹن سے بھی کم ہیں۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cmvg23p1lpgdo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4a31/live/14f59ad0-f056-11f1-99b6-a35a62fa4264.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cm3wg75w3x27o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/023b/live/e0f73510-ee14-11f1-ade6-13f6073b2e86.png",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
@@ -135,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-06T00:16:21.996558+05:00"
+  "email_sent_at": "2026-12-07T00:18:02.782632+05:00"
 }
