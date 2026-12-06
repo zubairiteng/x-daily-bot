@@ -38,7 +38,8 @@
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "ready"
+      "status": "posted",
+      "posted_at": "2026-12-06T15:25:21.032885+05:00"
     },
     {
       "id": "post-3",
