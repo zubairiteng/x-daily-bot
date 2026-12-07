@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -8,38 +8,36 @@
       "time_slot": "08:30 AM PKT",
       "category": "قومی و ریاستی امور",
       "format": "single",
-      "hook": "ریکوڈک حملہ: تین غیرملکیوں سمیت نو ہلاک، آسٹریلوی وزیرِاعظم کی مذمت",
-      "text": "⚠️ افسوسناک خبر: ریکوڈک حملہ: تین غیرملکیوں سمیت نو ہلاک، آسٹریلوی وزیرِاعظم کی مذمت\n\nادھر بیرک مائننگ کارپوریشن نے ایک بیان میں اس منصوبے پر جاری کام معطل کرنے کا اعلان کر دیا ہے۔\n\nانا للہ وانا الیہ راجعون۔\n\n#BreakingNews #Pakistan #Trending",
+      "hook": "ریکوڈک حملہ، پاکستان کا را پر الزام اور دلی کا ردعمل",
+      "text": "📢 اہم قومی پیش رفت: ریکوڈک حملہ، پاکستان کا را پر الزام اور دلی کا ردعمل\n\nحکام نے سات عسکریت پسندوں کو بھی ہلاک کرنے کا دعوی کیا تھا۔\n\n💬 اس بڑے حکومتی فیصلے کے بارے میں آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cv36g3e16w7yo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/a084/live/dd278540-f0ce-11f1-9105-71ad8febac3b.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cm1ewqppl11zo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/8064/live/7fc6a450-f20c-11f1-aa37-a9310bdd8731.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-1.jpg",
       "hashtags": [
         "#BreakingNews",
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-07T13:56:48.640786+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
       "time_slot": "11:30 AM PKT",
       "category": "معیشت و فنانس",
       "format": "single",
-      "hook": "سات بار آسمانی بجلی کا نشانہ بننے والا شخص، جو ہر بار بچ گیا",
-      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: سات بار آسمانی بجلی کا نشانہ بننے والا شخص، جو ہر بار بچ گیا\n\nیہ علاقہ پہاڑی اور گھنے جنگلات پر مشتمل ہے۔\n\n💬 کیا ملکی معیشت درست سمت میں جا رہی ہے یا بوجھ عوام پر ہی پڑے گا؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
+      "hook": "ڈی ایچ اے کراچی کو ٹیکس استثنیٰ دیے جانے کا عدالتی فیصلہ معطل",
+      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: ڈی ایچ اے کراچی کو ٹیکس استثنیٰ دیے جانے کا عدالتی فیصلہ معطل\n\nجمعے کے روز ہونے والی سماعت کے دوران ایف بی آر کی جانب سے ایڈووکیٹ حافظ احسان احمد کھوکھر عدالت میں پیش ہوئے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cwm2mrd0jzy6o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4af2/live/357e3810-f12e-11f1-a094-5fdc692f3e33.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cq4gn51mg835o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/b974/live/8aac32c0-f010-11f1-b798-c3540079c0bd.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-2.jpg",
       "hashtags": [
         "#Economy",
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-07T16:36:27.387171+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
@@ -57,27 +55,25 @@
         "#Science",
         "#Innovation"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-07T20:19:10.444812+05:00"
+      "status": "ready"
     },
     {
       "id": "post-4",
       "time_slot": "05:30 PM PKT",
       "category": "کھیل و قومی ایتھلیٹس",
       "format": "single",
-      "hook": "کھیلوں کے میدان سے اہم اپ ڈیٹ: قومی کھلاڑیوں کی کارکردگی کا جائزہ",
-      "text": "🔥 کھیل کے میدان سے بڑی خبر: کھیلوں کے میدان سے اہم اپ ڈیٹ: قومی کھلاڑیوں کی کارکردگی کا جائزہ\n\nکھلاڑیوں کے لیے بین الاقوامی سطح پر مسابقتی مواقع اور آئندہ میچز کے لیے خصوصی حکمت عملی تیار کر لی گئی ہے۔\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
-      "source_name": "ڈیجیٹل ڈیسک",
-      "source_url": "https://www.dawnnews.tv",
-      "image_url": "",
-      "image_path": "",
+      "hook": "پاکستانی کرکٹر ظہیر عباس کا انڈین کوچ گوتم گمبھیر کو مشورہ اور 1971 کی جنگ کا ذکر",
+      "text": "🔥 کھیل کے میدان سے بڑی خبر: پاکستانی کرکٹر ظہیر عباس کا انڈین کوچ گوتم گمبھیر کو مشورہ اور 1971 کی جنگ کا ذکر\n\nانھوں نے انڈین ٹیم کے ہیڈ کوچ کی تعریف بھی کی ہے۔\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
+      "source_name": "بی بی سی اردو",
+      "source_url": "https://www.bbc.com/urdu/articles/cmzx9ry67lnqo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/a9d8/live/d4262df0-f20b-11f1-aa37-a9310bdd8731.jpg",
+      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-4.jpg",
       "hashtags": [
         "#Cricket",
         "#PSL",
         "#PakistanCricket"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-07T21:19:06.066961+05:00"
+      "status": "ready"
     },
     {
       "id": "post-5",
@@ -95,19 +91,18 @@
         "#Investigation",
         "#Pakistan"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-07T22:39:54.367847+05:00"
+      "status": "ready"
     },
     {
       "id": "post-6",
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "فون سے الیکٹرک گاڑی تک: دنیا کو چلانے والی نایاب دھاتوں پر چین کا بڑھتا ہوا کنٹرول",
-      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: فون سے الیکٹرک گاڑی تک: دنیا کو چلانے والی نایاب دھاتوں پر چین کا بڑھتا ہوا کنٹرول\n\nامریکہ کے ذخائر 20 لاکھ ٹن سے بھی کم ہیں۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
+      "hook": "یمن میں سعودی فضائی حملے میں نو افراد ہلاک، 20 زخمی: حوثیوں کا دعویٰ",
+      "text": "⚠️ افسوسناک خبر: یمن میں سعودی فضائی حملے میں نو افراد ہلاک، 20 زخمی: حوثیوں کا دعویٰ\n\nانا للہ وانا الیہ راجعون۔ اللہ تعالیٰ مرحومین کے درجات بلند فرمائے۔\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cm3wg75w3x27o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/023b/live/e0f73510-ee14-11f1-ade6-13f6073b2e86.png",
+      "source_url": "https://www.bbc.co.uk/urdu/live/c6n90q103yx4t?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/355e/live/948570d0-f273-11f1-a094-5fdc692f3e33.png",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
@@ -135,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-07T00:18:02.782632+05:00"
+  "email_sent_at": "2026-12-08T04:17:15.288179+05:00"
 }
