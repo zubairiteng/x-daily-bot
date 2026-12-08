@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -8,76 +8,72 @@
       "time_slot": "08:30 AM PKT",
       "category": "قومی و ریاستی امور",
       "format": "single",
-      "hook": "ریکوڈک حملہ، پاکستان کا را پر الزام اور دلی کا ردعمل",
-      "text": "📢 اہم قومی پیش رفت: ریکوڈک حملہ، پاکستان کا را پر الزام اور دلی کا ردعمل\n\nحکام نے سات عسکریت پسندوں کو بھی ہلاک کرنے کا دعوی کیا تھا۔\n\n💬 اس بڑے حکومتی فیصلے کے بارے میں آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
+      "hook": "انڈیا کی افغانستان میں پاکستانی فضائی کارروائی کی مذمت",
+      "text": "📢 اہم قومی پیش رفت: انڈیا کی افغانستان میں پاکستانی فضائی کارروائی کی مذمت\n\nانڈیا نے افغانستان میں پاکستانی فضائی کارروائی کی مذمت کرتے ہوئے کہا ہے کہ یہ معاملہ ’ہمارے لیے شدید تشویش کا باعث ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cm1ewqppl11zo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/8064/live/7fc6a450-f20c-11f1-aa37-a9310bdd8731.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cwvg2422lpzqo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/e96e/live/15134ea0-f30c-11f1-8191-6d0139148463.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-1.jpg",
       "hashtags": [
         "#BreakingNews",
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-08T10:49:09.031936+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
       "time_slot": "11:30 AM PKT",
       "category": "معیشت و فنانس",
       "format": "single",
-      "hook": "ڈی ایچ اے کراچی کو ٹیکس استثنیٰ دیے جانے کا عدالتی فیصلہ معطل",
-      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: ڈی ایچ اے کراچی کو ٹیکس استثنیٰ دیے جانے کا عدالتی فیصلہ معطل\n\nجمعے کے روز ہونے والی سماعت کے دوران ایف بی آر کی جانب سے ایڈووکیٹ حافظ احسان احمد کھوکھر عدالت میں پیش ہوئے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
+      "hook": "ریکوڈک حملہ، غیر ملکی ملازمین کی ہلاکت اور منصوبے کی معطلی",
+      "text": "⚠️ افسوسناک خبر: ریکوڈک حملہ، غیر ملکی ملازمین کی ہلاکت اور منصوبے کی معطلی\n\nانا للہ وانا الیہ راجعون۔ اللہ تعالیٰ مرحومین کے درجات بلند فرمائے۔\n\n#Economy #PakistanNews #Breaking",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cq4gn51mg835o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/b974/live/8aac32c0-f010-11f1-b798-c3540079c0bd.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cxlyldnplz04o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/240c/live/b86bbd20-f18c-11f1-9de7-17714087e269.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-2.jpg",
       "hashtags": [
         "#Economy",
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-08T12:49:08.389821+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
       "time_slot": "02:00 PM PKT",
       "category": "ٹیکنالوجی و سائنس",
       "format": "single",
-      "hook": "جدید ڈیجیٹل دور کے تقاضے اور سائنسی ایجادات کا دائرہ کار وسیع",
-      "text": "🔬 سائنس اور ٹیکنالوجی کا نیا انقلاب: جدید ڈیجیٹل دور کے تقاضے اور سائنسی ایجادات کا دائرہ کار وسیع\n\nمعلومات تک فوری رسائی اور جدید ٹیکنالوجی کے استعمال سے روزمرہ زندگی کے مختلف شعبوں میں انقلابی تبدیلیاں آ رہی ہیں۔\n\n💬 کیا آپ روزمرہ زندگی میں اس جدید ٹیکنالوجی سے فائدہ اٹھاتے ہیں؟ کمنٹ کریں!\n\n#Technology #Science #Innovation",
-      "source_name": "ڈیجیٹل ڈیسک",
-      "source_url": "https://www.dawnnews.tv",
-      "image_url": "",
-      "image_path": "",
+      "hook": "جب اے آئی نے بی بی سی کو بم بنانے کا طریقہ بتایا",
+      "text": "🔬 سائنس اور ٹیکنالوجی کا نیا انقلاب: جب اے آئی نے بی بی سی کو بم بنانے کا طریقہ بتایا\n\nاس کے بعد مصنوعی ذہانت کی حفاظت سے متعلق مزید سخت ضوابط کے مطالبات سامنے آئے ہیں۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Technology #Science #Innovation",
+      "source_name": "بی بی سی اردو",
+      "source_url": "https://www.bbc.com/urdu/articles/cmg46pyxv3l7o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/d4d5/live/27d96a90-f2d2-11f1-a094-5fdc692f3e33.jpg",
+      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-3.jpg",
       "hashtags": [
         "#Technology",
         "#Science",
         "#Innovation"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-08T18:15:39.058848+05:00"
+      "status": "ready"
     },
     {
       "id": "post-4",
       "time_slot": "05:30 PM PKT",
       "category": "کھیل و قومی ایتھلیٹس",
       "format": "single",
-      "hook": "پاکستانی کرکٹر ظہیر عباس کا انڈین کوچ گوتم گمبھیر کو مشورہ اور 1971 کی جنگ کا ذکر",
-      "text": "🔥 کھیل کے میدان سے بڑی خبر: پاکستانی کرکٹر ظہیر عباس کا انڈین کوچ گوتم گمبھیر کو مشورہ اور 1971 کی جنگ کا ذکر\n\nانھوں نے انڈین ٹیم کے ہیڈ کوچ کی تعریف بھی کی ہے۔\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
-      "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cmzx9ry67lnqo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/a9d8/live/d4262df0-f20b-11f1-aa37-a9310bdd8731.jpg",
-      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-4.jpg",
+      "hook": "کھیلوں کے میدان سے اہم اپ ڈیٹ: قومی کھلاڑیوں کی کارکردگی کا جائزہ",
+      "text": "🔥 کھیل کے میدان سے بڑی خبر: کھیلوں کے میدان سے اہم اپ ڈیٹ: قومی کھلاڑیوں کی کارکردگی کا جائزہ\n\nکھلاڑیوں کے لیے بین الاقوامی سطح پر مسابقتی مواقع اور آئندہ میچز کے لیے خصوصی حکمت عملی تیار کر لی گئی ہے۔\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
+      "source_name": "ڈیجیٹل ڈیسک",
+      "source_url": "https://www.dawnnews.tv",
+      "image_url": "",
+      "image_path": "",
       "hashtags": [
         "#Cricket",
         "#PSL",
         "#PakistanCricket"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-08T18:57:46.465581+05:00"
+      "status": "ready"
     },
     {
       "id": "post-5",
@@ -102,11 +98,11 @@
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "یمن میں سعودی فضائی حملے میں نو افراد ہلاک، 20 زخمی: حوثیوں کا دعویٰ",
-      "text": "⚠️ افسوسناک خبر: یمن میں سعودی فضائی حملے میں نو افراد ہلاک، 20 زخمی: حوثیوں کا دعویٰ\n\nانا للہ وانا الیہ راجعون۔ اللہ تعالیٰ مرحومین کے درجات بلند فرمائے۔\n\n#WorldNews #Geopolitics #Global",
+      "hook": "چینی ایئر شو میں J-20A سٹیلتھ طیارے",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: چینی ایئر شو میں J-20A سٹیلتھ طیارے\n\nیہ ایئر شو چین کے انتہائی خفیہ عسکری پروگراموں کی ایک نادر جھلک عوامی سطح پر فراہم کرتا ہے۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.co.uk/urdu/live/c6n90q103yx4t?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/355e/live/948570d0-f273-11f1-a094-5fdc692f3e33.png",
+      "source_url": "https://www.bbc.com/urdu/articles/c6gqxkgj4vepo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/54d4/live/cbc78c40-f2b9-11f1-95e4-b54f501c1caf.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
@@ -134,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-08T04:17:15.288179+05:00"
+  "email_sent_at": "2026-12-09T01:51:57.379411+05:00"
 }
