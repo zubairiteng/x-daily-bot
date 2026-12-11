@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -8,11 +8,11 @@
       "time_slot": "08:30 AM PKT",
       "category": "قومی و ریاستی امور",
       "format": "single",
-      "hook": "کراچی میں پاکستان مخالف نعرہ بازی کے الزام میں چھ افراد گرفتار: پرچم اتارا نہیں گیا",
-      "text": "🚨 بڑا سیاسی زلزلہ: کراچی میں پاکستان مخالف نعرہ بازی کے الزام میں چھ افراد گرفتار: پرچم اتارا نہیں گیا\n\nواقعے کا مقدمہ تھانہ آرٹلری میدان میں درج کیا گیا۔\n\n💬 کیا یہ خالص قانونی کارروائی ہے یا سیاسی دباؤ؟ اپنی کھری رائے کمنٹ میں دیں!\n\n#BreakingNews #Pakistan #Trending",
+      "hook": "ہماری حکومت ایک مشکل دور میں اقتدار سنبھال رہی ہے: گادی آئزنکوٹ",
+      "text": "🚨 بڑا سیاسی زلزلہ: ہماری حکومت ایک مشکل دور میں اقتدار سنبھال رہی ہے: گادی آئزنکوٹ\n\nیہ ارکان اب آئزنکوٹ کے حکومتی اتحاد کے مقابلے میں اپوزیشن کا حصہ ہوں گے۔\n\n💬 کیا یہ خالص قانونی کارروائی ہے یا سیاسی دباؤ؟ اپنی کھری رائے کمنٹ میں دیں!\n\n#BreakingNews #Pakistan #Trending",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cxzd97j5pzy2o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/235b/live/4bc95e90-f211-11f1-aa37-a9310bdd8731.jpg",
+      "source_url": "https://www.bbc.co.uk/urdu/live/cklye7zve5qet?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7422/live/2451e8c0-f507-11f1-a177-cdd300155b36.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-1.jpg",
       "hashtags": [
         "#BreakingNews",
@@ -20,26 +20,25 @@
         "#Trending"
       ],
       "status": "posted",
-      "posted_at": "2026-12-10T11:19:06.955319+05:00"
+      "posted_at": "2026-12-11T08:51:06.634446+05:00"
     },
     {
       "id": "post-2",
       "time_slot": "11:30 AM PKT",
       "category": "معیشت و فنانس",
       "format": "single",
-      "hook": "پاکستان کی معیشت اور تجارتی اعشاریوں میں اہم پیش رفت",
-      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: پاکستان کی معیشت اور تجارتی اعشاریوں میں اہم پیش رفت\n\nملکی برآمدات میں اضافہ اور صنعتی شعبے کے لیے نئے معاشی اقدامات حتمی مراحل میں داخل ہو چکے ہیں۔\n\n💬 کیا ملکی معیشت درست سمت میں جا رہی ہے یا بوجھ عوام پر ہی پڑے گا؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
-      "source_name": "ڈیجیٹل ڈیسک",
-      "source_url": "https://www.dawnnews.tv",
-      "image_url": "",
-      "image_path": "",
+      "hook": "ڈیڑھ ملین ڈالر لینے والے جینسن ہوانگ کو اب پورے سال کی تنخواہ میں صرف ایک ڈالر ملے گا",
+      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: ڈیڑھ ملین ڈالر لینے والے جینسن ہوانگ کو اب پورے سال کی تنخواہ میں صرف ایک ڈالر ملے گا\n\n💬 کیا ملکی معیشت درست سمت میں جا رہی ہے یا بوجھ عوام پر ہی پڑے گا؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
+      "source_name": "بی بی سی اردو",
+      "source_url": "https://www.bbc.com/urdu/articles/cm7523gv5qv4o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/8b5d/live/778391b0-e7c9-11f1-99a1-253766e7ad8b.png",
+      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-2.jpg",
       "hashtags": [
         "#Economy",
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-10T11:49:07.404501+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
@@ -57,39 +56,37 @@
         "#Science",
         "#Innovation"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-10T14:58:26.097681+05:00"
+      "status": "ready"
     },
     {
       "id": "post-4",
       "time_slot": "05:30 PM PKT",
       "category": "کھیل و قومی ایتھلیٹس",
       "format": "single",
-      "hook": "ہاکی ٹیم کے بھیس میں امریکہ پہنچنے کا منصوبہ",
-      "text": "🔥 کھیل کے میدان سے بڑی خبر: ہاکی ٹیم کے بھیس میں امریکہ پہنچنے کا منصوبہ\n\nیہ افراد ہاکی کھلاڑی بن کر امریکہ میں ٹورنامنٹ میں شرکت کے لیے ویزا حاصل کرنے کی کوشش کر رہے تھے۔\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
+      "hook": "لندن میں ایف آئی اے اہلکار نے میرا فون ضبط کیا",
+      "text": "🔥 کھیل کے میدان سے بڑی خبر: لندن میں ایف آئی اے اہلکار نے میرا فون ضبط کیا\n\nان پیغامات میں انھوں نے مبینہ واقعے کی تفصیلات بیان کیں اور مدد طلب کی۔\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cm782qyjgnedo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/0a48/live/3db7e990-f3d6-11f1-b3ea-7d6e4c523b25.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/c3dx17gl97ggo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/5074/live/54323400-f485-11f1-aca7-67635249aad1.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-4.jpg",
       "hashtags": [
         "#Cricket",
         "#PSL",
         "#PakistanCricket"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-10T23:17:44.961420+05:00"
+      "status": "ready"
     },
     {
       "id": "post-5",
       "time_slot": "08:15 PM PKT",
       "category": "خصوصی جائزہ و تجزیہ",
       "format": "single",
-      "hook": "کنٹینرز پر گولیوں کے نشان اور سیاہ گاڑی",
-      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: کنٹینرز پر گولیوں کے نشان اور سیاہ گاڑی\n\nیہ واضح نہیں کہ آیا یہ گاڑی حملہ آوروں کے زیراستعمال تھی۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
-      "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cxlyldnplz04o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/9553/live/6df8d520-f385-11f1-b07a-6fead58c3c9e.png",
-      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-5.jpg",
+      "hook": "قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ",
+      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ\n\nخطے کے بدلتے ہوئے حالات اور اندرونی چیلنجز کے پیش نظر جامع حکمت عملی ناگزیر قرار دی گئی ہے۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
+      "source_name": "ڈیجیٹل ڈیسک",
+      "source_url": "https://www.dawnnews.tv",
+      "image_url": "",
+      "image_path": "",
       "hashtags": [
         "#Exclusive",
         "#Investigation",
@@ -102,11 +99,11 @@
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "قطر کی ریاض پر حوثی حملے کی مذمت",
-      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: قطر کی ریاض پر حوثی حملے کی مذمت\n\nیہ وہ کام ہے جو ہم سب کے ذمے باقی ہے اور یہ آپ کی ذمہ داری ہے۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
+      "hook": "سردمہری سے نئی قربت تک: 10 سال بعد پاکستان امریکہ مذاکرات کیوں اہم ہیں؟",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: سردمہری سے نئی قربت تک: 10 سال بعد پاکستان امریکہ مذاکرات کیوں اہم ہیں؟\n\nیہ مشاورت 10 دسمبر کو وزارتِ خارجہ میں منعقد ہو رہی ہے۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.co.uk/urdu/live/cmvg2zv0xqy1t?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1c88/live/28785510-f403-11f1-a443-271e54337b63.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cw772y450r6jo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/3eaa/live/26acb600-f475-11f1-a84a-317f12e8f123.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
@@ -120,12 +117,12 @@
       "time_slot": "11:15 PM PKT",
       "category": "تاریخ، ادب و مثبت فکر",
       "format": "single",
-      "hook": "تاریخی پس منظر اور اخلاقی اقدار کا معاشرتی شعور میں کردار",
-      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: تاریخی پس منظر اور اخلاقی اقدار کا معاشرتی شعور میں کردار\n\nماضی کے تجربات سے سیکھ کر باوقار اور پرامن معاشرے کے قیام کی مشترکہ ذمہ داری ہم سب پر عائد ہوتی ہے۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
-      "source_name": "ڈیجیٹل ڈیسک",
-      "source_url": "https://www.dawnnews.tv",
-      "image_url": "",
-      "image_path": "",
+      "hook": "58 لاکھ ڈالر کی تاریخی نیلامی",
+      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: 58 لاکھ ڈالر کی تاریخی نیلامی\n\nلیکن اس کی حتمی قیمت ایک دلچسپ بولی کے بعد 72 لاکھ ڈالر تک پہنچ گئی۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
+      "source_name": "بی بی سی اردو",
+      "source_url": "https://www.bbc.com/urdu/articles/c5yejewzgx9o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/0f81/live/f6392f00-ae77-11f1-a239-b70870855057.jpg",
+      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-7.jpg",
       "hashtags": [
         "#History",
         "#Facts",
@@ -134,5 +131,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-10T02:42:39.125275+05:00"
+  "email_sent_at": "2026-12-11T08:51:05.300818+05:00"
 }
