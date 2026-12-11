@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -8,38 +8,36 @@
       "time_slot": "08:30 AM PKT",
       "category": "قومی و ریاستی امور",
       "format": "single",
-      "hook": "ہماری حکومت ایک مشکل دور میں اقتدار سنبھال رہی ہے: گادی آئزنکوٹ",
-      "text": "🚨 بڑا سیاسی زلزلہ: ہماری حکومت ایک مشکل دور میں اقتدار سنبھال رہی ہے: گادی آئزنکوٹ\n\nیہ ارکان اب آئزنکوٹ کے حکومتی اتحاد کے مقابلے میں اپوزیشن کا حصہ ہوں گے۔\n\n💬 کیا یہ خالص قانونی کارروائی ہے یا سیاسی دباؤ؟ اپنی کھری رائے کمنٹ میں دیں!\n\n#BreakingNews #Pakistan #Trending",
+      "hook": "حنا جاوید قتل کیس: پنجاب حکومت نے ہائیکورٹ جج کی سربراہی میں ٹربیونل قائم کر دیا",
+      "text": "⚠️ افسوسناک خبر: حنا جاوید قتل کیس: پنجاب حکومت نے ہائیکورٹ جج کی سربراہی میں ٹربیونل قائم کر دیا\n\nمحکمہ داخلہ پنجاب نے ٹربیونل کے قیام کا نوٹیفکیشن جاری کر دیا ہے۔\n\nانا للہ وانا الیہ راجعون۔ اللہ تعالیٰ مرحومین کے درجات بلند فرمائے۔\n\n#BreakingNews #Pakistan #Trending",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.co.uk/urdu/live/cklye7zve5qet?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7422/live/2451e8c0-f507-11f1-a177-cdd300155b36.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cm89zpq58yv5o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/afad/live/fe058c80-c888-11f1-bc2e-018d645d8d21.png",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-1.jpg",
       "hashtags": [
         "#BreakingNews",
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-11T08:51:06.634446+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
       "time_slot": "11:30 AM PKT",
       "category": "معیشت و فنانس",
       "format": "single",
-      "hook": "ڈیڑھ ملین ڈالر لینے والے جینسن ہوانگ کو اب پورے سال کی تنخواہ میں صرف ایک ڈالر ملے گا",
-      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: ڈیڑھ ملین ڈالر لینے والے جینسن ہوانگ کو اب پورے سال کی تنخواہ میں صرف ایک ڈالر ملے گا\n\n💬 کیا ملکی معیشت درست سمت میں جا رہی ہے یا بوجھ عوام پر ہی پڑے گا؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
+      "hook": "بینک آف خیبر پر سائبر حملہ اور صارفین کی تشویش",
+      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: بینک آف خیبر پر سائبر حملہ اور صارفین کی تشویش\n\nتاہم ممکنہ مالی نقصان اور واقعے کی نوعیت کا تعین فرانزک آڈٹ کے بعد ہی ہو سکے گا۔\n\n💬 کیا ملکی معیشت درست سمت میں جا رہی ہے یا بوجھ عوام پر ہی پڑے گا؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cm7523gv5qv4o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/8b5d/live/778391b0-e7c9-11f1-99a1-253766e7ad8b.png",
+      "source_url": "https://www.bbc.com/urdu/articles/ckx28184pp7yo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4cc5/live/0f5c1200-f535-11f1-805c-df6553c0148b.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-2.jpg",
       "hashtags": [
         "#Economy",
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-11T12:49:05.826101+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
@@ -57,39 +55,37 @@
         "#Science",
         "#Innovation"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-11T14:19:05.100519+05:00"
+      "status": "ready"
     },
     {
       "id": "post-4",
       "time_slot": "05:30 PM PKT",
       "category": "کھیل و قومی ایتھلیٹس",
       "format": "single",
-      "hook": "لندن میں ایف آئی اے اہلکار نے میرا فون ضبط کیا",
-      "text": "🔥 کھیل کے میدان سے بڑی خبر: لندن میں ایف آئی اے اہلکار نے میرا فون ضبط کیا\n\nان پیغامات میں انھوں نے مبینہ واقعے کی تفصیلات بیان کیں اور مدد طلب کی۔\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
-      "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c3dx17gl97ggo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/5074/live/54323400-f485-11f1-aca7-67635249aad1.jpg",
-      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-4.jpg",
+      "hook": "کھیلوں کے میدان سے اہم اپ ڈیٹ: قومی کھلاڑیوں کی کارکردگی کا جائزہ",
+      "text": "🔥 کھیل کے میدان سے بڑی خبر: کھیلوں کے میدان سے اہم اپ ڈیٹ: قومی کھلاڑیوں کی کارکردگی کا جائزہ\n\nکھلاڑیوں کے لیے بین الاقوامی سطح پر مسابقتی مواقع اور آئندہ میچز کے لیے خصوصی حکمت عملی تیار کر لی گئی ہے۔\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
+      "source_name": "ڈیجیٹل ڈیسک",
+      "source_url": "https://www.dawnnews.tv",
+      "image_url": "",
+      "image_path": "",
       "hashtags": [
         "#Cricket",
         "#PSL",
         "#PakistanCricket"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-11T22:02:53.518275+05:00"
+      "status": "ready"
     },
     {
       "id": "post-5",
       "time_slot": "08:15 PM PKT",
       "category": "خصوصی جائزہ و تجزیہ",
       "format": "single",
-      "hook": "قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ",
-      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ\n\nخطے کے بدلتے ہوئے حالات اور اندرونی چیلنجز کے پیش نظر جامع حکمت عملی ناگزیر قرار دی گئی ہے۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
-      "source_name": "ڈیجیٹل ڈیسک",
-      "source_url": "https://www.dawnnews.tv",
-      "image_url": "",
-      "image_path": "",
+      "hook": "تحقیقات کا رخ خودکشی کی جانب موڑنے کا خدشہ",
+      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: تحقیقات کا رخ خودکشی کی جانب موڑنے کا خدشہ\n\nکراچی میں نوجوان تاجر میر رضا علی خان کے قتل کیس کی تحقیقات میں ایک نیا تنازع سامنے آیا ہے۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
+      "source_name": "بی بی سی اردو",
+      "source_url": "https://www.bbc.com/urdu/articles/cq1kdwl8x428o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/3117/live/f5d608e0-cc9e-11f1-94e6-edd4c60b2e1d.jpg",
+      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-5.jpg",
       "hashtags": [
         "#Exclusive",
         "#Investigation",
@@ -102,11 +98,11 @@
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "سردمہری سے نئی قربت تک: 10 سال بعد پاکستان امریکہ مذاکرات کیوں اہم ہیں؟",
-      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: سردمہری سے نئی قربت تک: 10 سال بعد پاکستان امریکہ مذاکرات کیوں اہم ہیں؟\n\nیہ مشاورت 10 دسمبر کو وزارتِ خارجہ میں منعقد ہو رہی ہے۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
+      "hook": "گادی آئزنکوٹ کا اقتدار سنبھالنا اسرائیل، خطے اور دنیا کے لیے کیا معنی رکھتا ہے؟",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: گادی آئزنکوٹ کا اقتدار سنبھالنا اسرائیل، خطے اور دنیا کے لیے کیا معنی رکھتا ہے؟\n\nانھوں نے غزہ کے لیے امریکہ کی قیادت میں تیار کردہ امن منصوبے سے اپنی وابستگی کی بھی توثیق کی ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cw772y450r6jo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/3eaa/live/26acb600-f475-11f1-a84a-317f12e8f123.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/c3y0x417vlklo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/1b0c/live/f9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
@@ -120,12 +116,12 @@
       "time_slot": "11:15 PM PKT",
       "category": "تاریخ، ادب و مثبت فکر",
       "format": "single",
-      "hook": "58 لاکھ ڈالر کی تاریخی نیلامی",
-      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: 58 لاکھ ڈالر کی تاریخی نیلامی\n\nلیکن اس کی حتمی قیمت ایک دلچسپ بولی کے بعد 72 لاکھ ڈالر تک پہنچ گئی۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
-      "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c5yejewzgx9o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/0f81/live/f6392f00-ae77-11f1-a239-b70870855057.jpg",
-      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-7.jpg",
+      "hook": "تاریخی پس منظر اور اخلاقی اقدار کا معاشرتی شعور میں کردار",
+      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: تاریخی پس منظر اور اخلاقی اقدار کا معاشرتی شعور میں کردار\n\nماضی کے تجربات سے سیکھ کر باوقار اور پرامن معاشرے کے قیام کی مشترکہ ذمہ داری ہم سب پر عائد ہوتی ہے۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
+      "source_name": "ڈیجیٹل ڈیسک",
+      "source_url": "https://www.dawnnews.tv",
+      "image_url": "",
+      "image_path": "",
       "hashtags": [
         "#History",
         "#Facts",
@@ -134,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-11T08:51:05.300818+05:00"
+  "email_sent_at": "2026-12-12T02:24:53.104202+05:00"
 }
