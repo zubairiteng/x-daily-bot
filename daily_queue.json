@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -19,57 +19,54 @@
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-13T13:36:07.999706+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
       "time_slot": "11:30 AM PKT",
       "category": "معیشت و فنانس",
       "format": "single",
-      "hook": "آئی ایم ایف سے ایک ارب 20 کروڑ ڈالر قرض کی منظوری",
-      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: آئی ایم ایف سے ایک ارب 20 کروڑ ڈالر قرض کی منظوری\n\nاس کے علاوہ ٹیکس کے نظام کو مزید آسان اور مؤثر بنانے کی ضرورت پر بھی زور دیا گیا ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
+      "hook": "دبئی کی تاریخ کا سب سے بڑا بجٹ: 110 ارب ڈالر کہاں خرچ ہوں گے؟",
+      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: دبئی کی تاریخ کا سب سے بڑا بجٹ: 110 ارب ڈالر کہاں خرچ ہوں گے؟\n\nانھوں نے اسے ’دبئی کی تاریخ کا سب سے بڑا بجٹ‘ قرار دیا ہے۔\n\n💬 کیا ملکی معیشت درست سمت میں جا رہی ہے یا بوجھ عوام پر ہی پڑے گا؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cxyvdlnm6qyqo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/a390/live/8b204740-f624-11f1-96c0-674ea22168dc.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/ckwy8zwn959eo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/2921/live/754d4290-f6e4-11f1-8410-0dd10441ac1a.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-2.jpg",
       "hashtags": [
         "#Economy",
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-13T20:49:05.187501+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
       "time_slot": "02:00 PM PKT",
       "category": "ٹیکنالوجی و سائنس",
       "format": "single",
-      "hook": "فوراً ہسپتال جائیں: کمپیوٹر کی خرابی دور کرنے کے لیے گفتگو کے دوران چیٹ جی پی ٹی",
-      "text": "🔬 سائنس اور ٹیکنالوجی کا نیا انقلاب: فوراً ہسپتال جائیں: کمپیوٹر کی خرابی دور کرنے کے لیے گفتگو کے دوران چیٹ جی پی ٹی\n\nبعد میں ڈاکٹروں نے تصدیق کی کہ انھیں فالج کا عارضی حملہ ہوا تھا۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Technology #Science #Innovation",
+      "hook": "نقد رقم رکھیں، پاسورڈز بھول جائیں",
+      "text": "🔬 سائنس اور ٹیکنالوجی کا نیا انقلاب: نقد رقم رکھیں، پاسورڈز بھول جائیں\n\nمیرے پاس آپ کے لیے ایک اچھی اور ایک بُری خبر ہے۔\n\n💬 کیا آپ روزمرہ زندگی میں اس جدید ٹیکنالوجی سے فائدہ اٹھاتے ہیں؟ کمنٹ کریں!\n\n#Technology #Science #Innovation",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/ck1wr1dznqv4o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/c59d/live/9cf6ec60-f5e5-11f1-a11e-7d1d67700488.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/ckpqr3rd91r8o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/ef2a/live/9bca68b0-f6f5-11f1-8356-f92457f632dc.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-3.jpg",
       "hashtags": [
         "#Technology",
         "#Science",
         "#Innovation"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-13T23:27:14.069269+05:00"
+      "status": "ready"
     },
     {
       "id": "post-4",
       "time_slot": "05:30 PM PKT",
       "category": "کھیل و قومی ایتھلیٹس",
       "format": "single",
-      "hook": "ثقلین مشتاق: ماہانہ 150 روپے میں ٹیوشن پڑھانے والے کرکٹر نے دوسرا کیسے ایجاد کیا؟",
-      "text": "🔥 کھیل کے میدان سے بڑی خبر: ثقلین مشتاق: ماہانہ 150 روپے میں ٹیوشن پڑھانے والے کرکٹر نے دوسرا کیسے ایجاد کیا؟\n\nیہ سن کر ثقلین پرانی یادوں میں کھو گئے۔\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
+      "hook": "آئی پی ایل سے ریٹائرمنٹ اور پی ایس ایل کھیلنے کی تصدیق",
+      "text": "🏏 کرکٹ کی دنیا میں دھماکہ: آئی پی ایل سے ریٹائرمنٹ اور پی ایس ایل کھیلنے کی تصدیق\n\nمگر اہم بات یہ ہے کہ مارش نے اس اعلان کے ساتھ 2027 کے دوران پاکستان سپر لیگ (پی ایس ایل) میں حصہ لینے کی بھی تصدیق کی ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/ckx28j98ze32o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/69a4/live/4364ddc0-f562-11f1-87e6-5905f318c370.png",
+      "source_url": "https://www.bbc.com/urdu/articles/ck8dvnzdvqzeo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/3267/live/7cae44c0-f6c2-11f1-a555-0dcae3b3f54a.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-4.jpg",
       "hashtags": [
         "#Cricket",
@@ -101,11 +98,11 @@
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "ایران جنگ نے عالمی اسلحہ مارکیٹ کو کیسے بدلا اور پاکستان",
-      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: ایران جنگ نے عالمی اسلحہ مارکیٹ کو کیسے بدلا اور پاکستان\n\nایران جنگ کے بعد خلیجی ممالک کی اسلحہ خریداری کی ترجیحات بدل رہی ہیں۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
+      "hook": "یمن میں حوثیوں کے خلاف سعودی حمایت یافتہ فورسز کی کارروائیاں",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: یمن میں حوثیوں کے خلاف سعودی حمایت یافتہ فورسز کی کارروائیاں\n\nان کارروائیوں میں حوثیوں کی 111 فوجی گاڑیاں بھی تباہ کرنے کا دعویٰ کیا گیا ہے۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/ck782g7zz684o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/b441/live/05a6c9e0-f5f7-11f1-83dd-e7015126b05c.jpg",
+      "source_url": "https://www.bbc.co.uk/urdu/live/cklye7zve5qet?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/aa44/live/f439dad0-f72c-11f1-a177-cdd300155b36.png",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
@@ -119,12 +116,12 @@
       "time_slot": "11:15 PM PKT",
       "category": "تاریخ، ادب و مثبت فکر",
       "format": "single",
-      "hook": "فکر نہ کریں، میں کہیں نہیں جا رہا",
-      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: فکر نہ کریں، میں کہیں نہیں جا رہا\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
-      "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cm0qjyjkk00eo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/e19c/live/58ab5c00-f575-11f1-bfbb-f7af3aca34ba.png",
-      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-7.jpg",
+      "hook": "تاریخی پس منظر اور اخلاقی اقدار کا معاشرتی شعور میں کردار",
+      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: تاریخی پس منظر اور اخلاقی اقدار کا معاشرتی شعور میں کردار\n\nماضی کے تجربات سے سیکھ کر باوقار اور پرامن معاشرے کے قیام کی مشترکہ ذمہ داری ہم سب پر عائد ہوتی ہے۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
+      "source_name": "ڈیجیٹل ڈیسک",
+      "source_url": "https://www.dawnnews.tv",
+      "image_url": "",
+      "image_path": "",
       "hashtags": [
         "#History",
         "#Facts",
@@ -133,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-13T00:41:33.767827+05:00"
+  "email_sent_at": "2026-12-14T05:57:06.212558+05:00"
 }
