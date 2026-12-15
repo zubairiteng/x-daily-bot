@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -8,11 +8,11 @@
       "time_slot": "08:30 AM PKT",
       "category": "قومی و ریاستی امور",
       "format": "single",
-      "hook": "سردمہری سے نئی قربت تک: 10 سال بعد پاکستان امریکہ مذاکرات کیوں اہم ہیں؟",
-      "text": "📢 اہم قومی پیش رفت: سردمہری سے نئی قربت تک: 10 سال بعد پاکستان امریکہ مذاکرات کیوں اہم ہیں؟\n\nیہ مشاورت 10 دسمبر کو وزارتِ خارجہ میں منعقد ہو رہی ہے۔\n\n💬 اس بڑے حکومتی فیصلے کے بارے میں آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
+      "hook": "کیا پاکستان کے لیے گیم چینجر قرار دیے جانے والے ریکوڈک منصوبے کا مستقبل خطرے میں ہے؟",
+      "text": "📢 اہم قومی پیش رفت: کیا پاکستان کے لیے گیم چینجر قرار دیے جانے والے ریکوڈک منصوبے کا مستقبل خطرے میں ہے؟\n\n💬 اس بڑے حکومتی فیصلے کے بارے میں آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cw772y450r6jo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/3eaa/live/26acb600-f475-11f1-a84a-317f12e8f123.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cqz0kz3412kmo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/2770/live/e5a0be00-f72a-11f1-9e95-1bf3157f852a.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-1.jpg",
       "hashtags": [
         "#BreakingNews",
@@ -20,94 +20,90 @@
         "#Trending"
       ],
       "status": "posted",
-      "posted_at": "2026-12-14T13:17:06.328719+05:00"
+      "posted_at": "2026-12-15T10:39:47.843869+05:00"
     },
     {
       "id": "post-2",
       "time_slot": "11:30 AM PKT",
       "category": "معیشت و فنانس",
       "format": "single",
-      "hook": "دبئی کی تاریخ کا سب سے بڑا بجٹ: 110 ارب ڈالر کہاں خرچ ہوں گے؟",
-      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: دبئی کی تاریخ کا سب سے بڑا بجٹ: 110 ارب ڈالر کہاں خرچ ہوں گے؟\n\nانھوں نے اسے ’دبئی کی تاریخ کا سب سے بڑا بجٹ‘ قرار دیا ہے۔\n\n💬 کیا ملکی معیشت درست سمت میں جا رہی ہے یا بوجھ عوام پر ہی پڑے گا؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
+      "hook": "آئی ایم ایف سے ایک ارب 20 کروڑ ڈالر قرض کی منظوری",
+      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: آئی ایم ایف سے ایک ارب 20 کروڑ ڈالر قرض کی منظوری\n\nاس کے علاوہ ٹیکس کے نظام کو مزید آسان اور مؤثر بنانے کی ضرورت پر بھی زور دیا گیا ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/ckwy8zwn959eo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/2921/live/754d4290-f6e4-11f1-8410-0dd10441ac1a.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cxyvdlnm6qyqo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/a390/live/8b204740-f624-11f1-96c0-674ea22168dc.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-2.jpg",
       "hashtags": [
         "#Economy",
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-14T19:49:05.605704+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
       "time_slot": "02:00 PM PKT",
       "category": "ٹیکنالوجی و سائنس",
       "format": "single",
-      "hook": "نقد رقم رکھیں، پاسورڈز بھول جائیں",
-      "text": "🔬 سائنس اور ٹیکنالوجی کا نیا انقلاب: نقد رقم رکھیں، پاسورڈز بھول جائیں\n\nمیرے پاس آپ کے لیے ایک اچھی اور ایک بُری خبر ہے۔\n\n💬 کیا آپ روزمرہ زندگی میں اس جدید ٹیکنالوجی سے فائدہ اٹھاتے ہیں؟ کمنٹ کریں!\n\n#Technology #Science #Innovation",
-      "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/ckpqr3rd91r8o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/ef2a/live/9bca68b0-f6f5-11f1-8356-f92457f632dc.jpg",
-      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-3.jpg",
+      "hook": "جدید ڈیجیٹل دور کے تقاضے اور سائنسی ایجادات کا دائرہ کار وسیع",
+      "text": "🔬 سائنس اور ٹیکنالوجی کا نیا انقلاب: جدید ڈیجیٹل دور کے تقاضے اور سائنسی ایجادات کا دائرہ کار وسیع\n\nمعلومات تک فوری رسائی اور جدید ٹیکنالوجی کے استعمال سے روزمرہ زندگی کے مختلف شعبوں میں انقلابی تبدیلیاں آ رہی ہیں۔\n\n💬 کیا آپ روزمرہ زندگی میں اس جدید ٹیکنالوجی سے فائدہ اٹھاتے ہیں؟ کمنٹ کریں!\n\n#Technology #Science #Innovation",
+      "source_name": "ڈیجیٹل ڈیسک",
+      "source_url": "https://www.dawnnews.tv",
+      "image_url": "",
+      "image_path": "",
       "hashtags": [
         "#Technology",
         "#Science",
         "#Innovation"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-14T20:19:04.524746+05:00"
+      "status": "ready"
     },
     {
       "id": "post-4",
       "time_slot": "05:30 PM PKT",
       "category": "کھیل و قومی ایتھلیٹس",
       "format": "single",
-      "hook": "آئی پی ایل سے ریٹائرمنٹ اور پی ایس ایل کھیلنے کی تصدیق",
-      "text": "🏏 کرکٹ کی دنیا میں دھماکہ: آئی پی ایل سے ریٹائرمنٹ اور پی ایس ایل کھیلنے کی تصدیق\n\nمگر اہم بات یہ ہے کہ مارش نے اس اعلان کے ساتھ 2027 کے دوران پاکستان سپر لیگ (پی ایس ایل) میں حصہ لینے کی بھی تصدیق کی ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
+      "hook": "آئی پی ایل کو چھوڑ کر غیر ملکی کرکٹر پاکستان سپر لیگ کا رُخ کیوں کر رہے ہیں؟",
+      "text": "🔥 کھیل کے میدان سے بڑی خبر: آئی پی ایل کو چھوڑ کر غیر ملکی کرکٹر پاکستان سپر لیگ کا رُخ کیوں کر رہے ہیں؟\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/ck8dvnzdvqzeo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/3267/live/7cae44c0-f6c2-11f1-a555-0dcae3b3f54a.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/c64gn1eemn98o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/1732/live/1f668190-f836-11f1-a177-cdd300155b36.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-4.jpg",
       "hashtags": [
         "#Cricket",
         "#PSL",
         "#PakistanCricket"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-14T20:40:49.904000+05:00"
+      "status": "ready"
     },
     {
       "id": "post-5",
       "time_slot": "08:15 PM PKT",
       "category": "خصوصی جائزہ و تجزیہ",
       "format": "single",
-      "hook": "قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ",
-      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ\n\nخطے کے بدلتے ہوئے حالات اور اندرونی چیلنجز کے پیش نظر جامع حکمت عملی ناگزیر قرار دی گئی ہے۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
-      "source_name": "ڈیجیٹل ڈیسک",
-      "source_url": "https://www.dawnnews.tv",
-      "image_url": "",
-      "image_path": "",
+      "hook": "مجتبیٰ خامنہ ای کی مرجعیت کا معمہ",
+      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: مجتبیٰ خامنہ ای کی مرجعیت کا معمہ\n\nالبتہ جامعہ مدرسین کی توثیق کے بغیر ان کی مرجعیت کو سرکاری سطح پر مستحکم کرنا مشکل دکھائی دیتا ہے۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
+      "source_name": "بی بی سی اردو",
+      "source_url": "https://www.bbc.com/urdu/articles/c3rrg4dxk4xdo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/d727/live/9a940a80-f7c4-11f1-9602-df1e2a6c7f07.jpg",
+      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-5.jpg",
       "hashtags": [
         "#Exclusive",
         "#Investigation",
         "#Pakistan"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-14T20:49:05.032987+05:00"
+      "status": "ready"
     },
     {
       "id": "post-6",
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "یمن میں حوثیوں کے خلاف سعودی حمایت یافتہ فورسز کی کارروائیاں",
-      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: یمن میں حوثیوں کے خلاف سعودی حمایت یافتہ فورسز کی کارروائیاں\n\nان کارروائیوں میں حوثیوں کی 111 فوجی گاڑیاں بھی تباہ کرنے کا دعویٰ کیا گیا ہے۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
+      "hook": "سعودی فوجی اتحاد کا حوثیوں کی جانب سے داغا گیا بیلسٹک میزائل اور ڈرون مار گرانے",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: سعودی فوجی اتحاد کا حوثیوں کی جانب سے داغا گیا بیلسٹک میزائل اور ڈرون مار گرانے\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.co.uk/urdu/live/cklye7zve5qet?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/aa44/live/f439dad0-f72c-11f1-a177-cdd300155b36.png",
+      "source_url": "https://www.bbc.co.uk/urdu/live/cwm2mqzgrq7lt?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/bc16/live/1d6d7e70-f83b-11f1-a177-cdd300155b36.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
@@ -135,5 +131,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-14T05:57:06.212558+05:00"
+  "email_sent_at": "2026-12-15T10:39:44.571443+05:00"
 }
