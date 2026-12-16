@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -19,27 +19,25 @@
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-15T10:39:47.843869+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
       "time_slot": "11:30 AM PKT",
       "category": "معیشت و فنانس",
       "format": "single",
-      "hook": "آئی ایم ایف سے ایک ارب 20 کروڑ ڈالر قرض کی منظوری",
-      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: آئی ایم ایف سے ایک ارب 20 کروڑ ڈالر قرض کی منظوری\n\nاس کے علاوہ ٹیکس کے نظام کو مزید آسان اور مؤثر بنانے کی ضرورت پر بھی زور دیا گیا ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
+      "hook": "امریکہ اور انڈیا میں 500 ارب ڈالر کے عبوری تجارتی معاہدے پر اٹھتے سوالات",
+      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: امریکہ اور انڈیا میں 500 ارب ڈالر کے عبوری تجارتی معاہدے پر اٹھتے سوالات\n\nسب سے اہم سوال اس عبوری معاہدے کی شرائط کو منظرِ عام پر نہ لانے سے متعلق ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cxyvdlnm6qyqo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/a390/live/8b204740-f624-11f1-96c0-674ea22168dc.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/c9e85e6px7mvo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4c20/live/083cbd90-f895-11f1-bf9a-b5a2f62eb40e.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-2.jpg",
       "hashtags": [
         "#Economy",
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-15T14:49:08.208814+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
@@ -57,38 +55,36 @@
         "#Science",
         "#Innovation"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-15T17:41:42.427177+05:00"
+      "status": "ready"
     },
     {
       "id": "post-4",
       "time_slot": "05:30 PM PKT",
       "category": "کھیل و قومی ایتھلیٹس",
       "format": "single",
-      "hook": "آئی پی ایل کو چھوڑ کر غیر ملکی کرکٹر پاکستان سپر لیگ کا رُخ کیوں کر رہے ہیں؟",
-      "text": "🔥 کھیل کے میدان سے بڑی خبر: آئی پی ایل کو چھوڑ کر غیر ملکی کرکٹر پاکستان سپر لیگ کا رُخ کیوں کر رہے ہیں؟\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
+      "hook": "ڈیرل مچل اور بریسویل بھی پی ایس ایل کا حصہ",
+      "text": "🏏 کرکٹ کی دنیا میں دھماکہ: ڈیرل مچل اور بریسویل بھی پی ایس ایل کا حصہ\n\n💬 کیا آپ اس فیصلے کے حق میں ہیں یا سخت مخالف ہیں؟ کمنٹ میں کھل کر بتائیں!\n\n#Cricket #PSL #PakistanCricket",
       "source_name": "بی بی سی اردو",
       "source_url": "https://www.bbc.com/urdu/articles/c64gn1eemn98o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/1732/live/1f668190-f836-11f1-a177-cdd300155b36.jpg",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/356b/live/798bc190-f88f-11f1-8c6e-a14b8e065084.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-4.jpg",
       "hashtags": [
         "#Cricket",
         "#PSL",
         "#PakistanCricket"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-15T18:19:06.831660+05:00"
+      "status": "ready"
     },
     {
       "id": "post-5",
       "time_slot": "08:15 PM PKT",
       "category": "خصوصی جائزہ و تجزیہ",
       "format": "single",
-      "hook": "مجتبیٰ خامنہ ای کی مرجعیت کا معمہ",
-      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: مجتبیٰ خامنہ ای کی مرجعیت کا معمہ\n\nالبتہ جامعہ مدرسین کی توثیق کے بغیر ان کی مرجعیت کو سرکاری سطح پر مستحکم کرنا مشکل دکھائی دیتا ہے۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
+      "hook": "علی خامنہ ای کی وصیت کا معمہ",
+      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: علی خامنہ ای کی وصیت کا معمہ\n\nدلچسپ بات یہ ہے کہ آیت اللہ روح اللہ خمینی کی یہ وصیت خود آیت اللہ علی خامنہ ای نے پڑھی تھی۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c3rrg4dxk4xdo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/d727/live/9a940a80-f7c4-11f1-9602-df1e2a6c7f07.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cqvg2y305pppo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/9efd/live/e11e4940-f7d1-11f1-b95c-91d88a434df7.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-5.jpg",
       "hashtags": [
         "#Exclusive",
@@ -102,11 +98,11 @@
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "سعودی فوجی اتحاد کا حوثیوں کی جانب سے داغا گیا بیلسٹک میزائل اور ڈرون مار گرانے",
-      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: سعودی فوجی اتحاد کا حوثیوں کی جانب سے داغا گیا بیلسٹک میزائل اور ڈرون مار گرانے\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
+      "hook": "امی کہتی تھیں وقت ضائع مت کرو",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: امی کہتی تھیں وقت ضائع مت کرو\n\nوہ کہتی تھیں کہ میں وقت ضائع کر رہا ہوں۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.co.uk/urdu/live/cwm2mqzgrq7lt?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/bc16/live/1d6d7e70-f83b-11f1-a177-cdd300155b36.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cqe9k71jlnk0o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/b423/live/510f2bb0-f63e-11f1-bbc1-63997c6f5d9c.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
@@ -134,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-15T10:39:44.571443+05:00"
+  "email_sent_at": "2026-12-16T06:32:16.922263+05:00"
 }
