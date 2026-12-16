@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -8,38 +8,36 @@
       "time_slot": "08:30 AM PKT",
       "category": "قومی و ریاستی امور",
       "format": "single",
-      "hook": "کیا پاکستان کے لیے گیم چینجر قرار دیے جانے والے ریکوڈک منصوبے کا مستقبل خطرے میں ہے؟",
-      "text": "📢 اہم قومی پیش رفت: کیا پاکستان کے لیے گیم چینجر قرار دیے جانے والے ریکوڈک منصوبے کا مستقبل خطرے میں ہے؟\n\n💬 اس بڑے حکومتی فیصلے کے بارے میں آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
+      "hook": "خیبر پختونخوا میں پولیس امن کمیٹیاں کیوں متنازع ہوئیں اور حکومت نے ان پر پابندی کیوں",
+      "text": "🚨 بڑا سیاسی زلزلہ: خیبر پختونخوا میں پولیس امن کمیٹیاں کیوں متنازع ہوئیں اور حکومت نے ان پر پابندی کیوں\n\nیہ فیصلہ پشاور میں وزیراعظم شہباز شریف کی زیر صدارت ایپکس کمیٹی کے اجلاس کے بعد سامنے آیا ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cqz0kz3412kmo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/2770/live/e5a0be00-f72a-11f1-9e95-1bf3157f852a.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/c615ejqpqgq9o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4cc1/live/eb1760c0-f886-11f1-9640-53a78e398cb4.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-1.jpg",
       "hashtags": [
         "#BreakingNews",
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-16T12:49:11.336526+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
       "time_slot": "11:30 AM PKT",
       "category": "معیشت و فنانس",
       "format": "single",
-      "hook": "امریکہ اور انڈیا میں 500 ارب ڈالر کے عبوری تجارتی معاہدے پر اٹھتے سوالات",
-      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: امریکہ اور انڈیا میں 500 ارب ڈالر کے عبوری تجارتی معاہدے پر اٹھتے سوالات\n\nسب سے اہم سوال اس عبوری معاہدے کی شرائط کو منظرِ عام پر نہ لانے سے متعلق ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
+      "hook": "آئی ایم ایف سے ایک ارب 20 کروڑ ڈالر قرض کی منظوری",
+      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: آئی ایم ایف سے ایک ارب 20 کروڑ ڈالر قرض کی منظوری\n\nاس کے علاوہ ٹیکس کے نظام کو مزید آسان اور مؤثر بنانے کی ضرورت پر بھی زور دیا گیا ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c9e85e6px7mvo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4c20/live/083cbd90-f895-11f1-bf9a-b5a2f62eb40e.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cxyvdlnm6qyqo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/a390/live/8b204740-f624-11f1-96c0-674ea22168dc.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-2.jpg",
       "hashtags": [
         "#Economy",
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-16T17:49:05.984259+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
@@ -57,46 +55,43 @@
         "#Science",
         "#Innovation"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-16T18:49:06.038903+05:00"
+      "status": "ready"
     },
     {
       "id": "post-4",
       "time_slot": "05:30 PM PKT",
       "category": "کھیل و قومی ایتھلیٹس",
       "format": "single",
-      "hook": "ڈیرل مچل اور بریسویل بھی پی ایس ایل کا حصہ",
-      "text": "🏏 کرکٹ کی دنیا میں دھماکہ: ڈیرل مچل اور بریسویل بھی پی ایس ایل کا حصہ\n\n💬 کیا آپ اس فیصلے کے حق میں ہیں یا سخت مخالف ہیں؟ کمنٹ میں کھل کر بتائیں!\n\n#Cricket #PSL #PakistanCricket",
+      "hook": "مچل مارش کے بعد لیئم لیونگسٹون بھی پی ایس ایل میں شامل",
+      "text": "🏏 کرکٹ کی دنیا میں دھماکہ: مچل مارش کے بعد لیئم لیونگسٹون بھی پی ایس ایل میں شامل\n\nاس وقت ایسے سوالات اٹھانے کے پیچھے مخالف فریق کا ہاتھ ہے۔\n\n💬 کیا آپ اس فیصلے کے حق میں ہیں یا سخت مخالف ہیں؟ کمنٹ میں کھل کر بتائیں!\n\n#Cricket #PSL #PakistanCricket",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c64gn1eemn98o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/356b/live/798bc190-f88f-11f1-8c6e-a14b8e065084.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/c8lyd05g4edyo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/d4b1/live/776e0c40-f940-11f1-8195-9b194497d3ab.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-4.jpg",
       "hashtags": [
         "#Cricket",
         "#PSL",
         "#PakistanCricket"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-16T19:19:05.322824+05:00"
+      "status": "ready"
     },
     {
       "id": "post-5",
       "time_slot": "08:15 PM PKT",
       "category": "خصوصی جائزہ و تجزیہ",
       "format": "single",
-      "hook": "علی خامنہ ای کی وصیت کا معمہ",
-      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: علی خامنہ ای کی وصیت کا معمہ\n\nدلچسپ بات یہ ہے کہ آیت اللہ روح اللہ خمینی کی یہ وصیت خود آیت اللہ علی خامنہ ای نے پڑھی تھی۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
-      "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cqvg2y305pppo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/9efd/live/e11e4940-f7d1-11f1-b95c-91d88a434df7.jpg",
-      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-5.jpg",
+      "hook": "قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ",
+      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ\n\nخطے کے بدلتے ہوئے حالات اور اندرونی چیلنجز کے پیش نظر جامع حکمت عملی ناگزیر قرار دی گئی ہے۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
+      "source_name": "ڈیجیٹل ڈیسک",
+      "source_url": "https://www.dawnnews.tv",
+      "image_url": "",
+      "image_path": "",
       "hashtags": [
         "#Exclusive",
         "#Investigation",
         "#Pakistan"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-16T20:19:08.016054+05:00"
+      "status": "ready"
     },
     {
       "id": "post-6",
@@ -121,12 +116,12 @@
       "time_slot": "11:15 PM PKT",
       "category": "تاریخ، ادب و مثبت فکر",
       "format": "single",
-      "hook": "تاریخی پس منظر اور اخلاقی اقدار کا معاشرتی شعور میں کردار",
-      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: تاریخی پس منظر اور اخلاقی اقدار کا معاشرتی شعور میں کردار\n\nماضی کے تجربات سے سیکھ کر باوقار اور پرامن معاشرے کے قیام کی مشترکہ ذمہ داری ہم سب پر عائد ہوتی ہے۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
-      "source_name": "ڈیجیٹل ڈیسک",
-      "source_url": "https://www.dawnnews.tv",
-      "image_url": "",
-      "image_path": "",
+      "hook": "آئی پی ایل کی تاریخ کی مہنگی ترین نیلامی",
+      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: آئی پی ایل کی تاریخ کی مہنگی ترین نیلامی\n\nوہ اب تک اپنے انٹرنیشنل کیریئر میں مجموعی طور 57 وکٹیں حاصل کر چکے ہیں۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
+      "source_name": "بی بی سی اردو",
+      "source_url": "https://www.bbc.com/urdu/articles/cwm254gy0x0ko?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4186/live/c7ae8b30-f954-11f1-a11e-7d1d67700488.jpg",
+      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-7.jpg",
       "hashtags": [
         "#History",
         "#Facts",
@@ -135,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-16T06:32:16.922263+05:00"
+  "email_sent_at": "2026-12-17T02:55:49.008299+05:00"
 }
