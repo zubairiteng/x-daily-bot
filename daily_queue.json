@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -8,38 +8,36 @@
       "time_slot": "08:30 AM PKT",
       "category": "قومی و ریاستی امور",
       "format": "single",
-      "hook": "خیبر پختونخوا میں پولیس امن کمیٹیاں کیوں متنازع ہوئیں اور حکومت نے ان پر پابندی کیوں",
-      "text": "🚨 بڑا سیاسی زلزلہ: خیبر پختونخوا میں پولیس امن کمیٹیاں کیوں متنازع ہوئیں اور حکومت نے ان پر پابندی کیوں\n\nیہ فیصلہ پشاور میں وزیراعظم شہباز شریف کی زیر صدارت ایپکس کمیٹی کے اجلاس کے بعد سامنے آیا ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
+      "hook": "مشرقی پاکستان سے آخری پرواز",
+      "text": "📢 اہم قومی پیش رفت: مشرقی پاکستان سے آخری پرواز\n\nمگر یہ پائلٹ قید نہیں، فرار چاہتے تھے۔\n\n💬 اس بڑے حکومتی فیصلے کے بارے میں آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c615ejqpqgq9o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4cc1/live/eb1760c0-f886-11f1-9640-53a78e398cb4.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cjdrj45l1djo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/0b32/live/d93ddd90-d940-11f0-8795-699882bb8db2.png",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-1.jpg",
       "hashtags": [
         "#BreakingNews",
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-17T12:19:08.473092+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
       "time_slot": "11:30 AM PKT",
       "category": "معیشت و فنانس",
       "format": "single",
-      "hook": "آئی ایم ایف سے ایک ارب 20 کروڑ ڈالر قرض کی منظوری",
-      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: آئی ایم ایف سے ایک ارب 20 کروڑ ڈالر قرض کی منظوری\n\nاس کے علاوہ ٹیکس کے نظام کو مزید آسان اور مؤثر بنانے کی ضرورت پر بھی زور دیا گیا ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
+      "hook": "فوجی فرٹیلائزر 25 سال پرانے ٹیکس تنازع میں اپنی سرکاری ملکیت ثابت کیوں نہ کر سکی؟",
+      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: فوجی فرٹیلائزر 25 سال پرانے ٹیکس تنازع میں اپنی سرکاری ملکیت ثابت کیوں نہ کر سکی؟\n\n2025 میں فوجی فرٹیلائزر کی مجموعی مالیت کا تخمینہ 5_90 ارب ڈالر لگایا گیا تھا۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cxyvdlnm6qyqo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/a390/live/8b204740-f624-11f1-96c0-674ea22168dc.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cxyvdd4999g9o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/53fe/live/d9325cb0-f9d6-11f1-830b-53a5094f355f.png",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-2.jpg",
       "hashtags": [
         "#Economy",
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-17T12:49:08.018569+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
@@ -57,77 +55,73 @@
         "#Science",
         "#Innovation"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-17T20:19:05.937796+05:00"
+      "status": "ready"
     },
     {
       "id": "post-4",
       "time_slot": "05:30 PM PKT",
       "category": "کھیل و قومی ایتھلیٹس",
       "format": "single",
-      "hook": "مچل مارش کے بعد لیئم لیونگسٹون بھی پی ایس ایل میں شامل",
-      "text": "🏏 کرکٹ کی دنیا میں دھماکہ: مچل مارش کے بعد لیئم لیونگسٹون بھی پی ایس ایل میں شامل\n\nاس وقت ایسے سوالات اٹھانے کے پیچھے مخالف فریق کا ہاتھ ہے۔\n\n💬 کیا آپ اس فیصلے کے حق میں ہیں یا سخت مخالف ہیں؟ کمنٹ میں کھل کر بتائیں!\n\n#Cricket #PSL #PakistanCricket",
+      "hook": "اب بنگلہ دیشی کھلاڑی سکیورٹی رسک نہیں رہے؟",
+      "text": "🔥 کھیل کے میدان سے بڑی خبر: اب بنگلہ دیشی کھلاڑی سکیورٹی رسک نہیں رہے؟\n\nکرک انفو کے مطابق ناہید رانا کی نیلامی کی قیمت اب تک آئی پی ایل میں کسی بنگلہ دیشی کھلاڑی کے لیے لگائی جانے والی سب سے بڑی بولی تھی۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c8lyd05g4edyo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/d4b1/live/776e0c40-f940-11f1-8195-9b194497d3ab.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/ckn80061l62jo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/dc0f/live/f4b9b590-fa13-11f1-837e-c9a263082d10.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-4.jpg",
       "hashtags": [
         "#Cricket",
         "#PSL",
         "#PakistanCricket"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-17T20:49:05.992089+05:00"
+      "status": "ready"
     },
     {
       "id": "post-5",
       "time_slot": "08:15 PM PKT",
       "category": "خصوصی جائزہ و تجزیہ",
       "format": "single",
-      "hook": "قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ",
-      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ\n\nخطے کے بدلتے ہوئے حالات اور اندرونی چیلنجز کے پیش نظر جامع حکمت عملی ناگزیر قرار دی گئی ہے۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
-      "source_name": "ڈیجیٹل ڈیسک",
-      "source_url": "https://www.dawnnews.tv",
-      "image_url": "",
-      "image_path": "",
+      "hook": "حنا جاوید قتل کیس: پراسیکیوٹر جنرل کا فیکٹ فائنڈنگ کمیٹی کی رپورٹ کی حمایت سے انکار",
+      "text": "⚠️ افسوسناک خبر: حنا جاوید قتل کیس: پراسیکیوٹر جنرل کا فیکٹ فائنڈنگ کمیٹی کی رپورٹ کی حمایت سے انکار\n\nCourtesy Sabah Bano Malik انتباہ: اس خبر میں کچھ ایسی تفصیلات ہیں جو قارئین کے لیے تکلیف دہ ہو سکتی ہیں۔\n\nانا للہ وانا الیہ راجعون۔\n\n#Exclusive #Investigation #Pakistan",
+      "source_name": "بی بی سی اردو",
+      "source_url": "https://www.bbc.com/urdu/articles/c39w9z40r429o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/2c4a/live/69d01220-f95b-11f1-a177-cdd300155b36.png",
+      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-5.jpg",
       "hashtags": [
         "#Exclusive",
         "#Investigation",
         "#Pakistan"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-17T21:19:05.156242+05:00"
+      "status": "ready"
     },
     {
       "id": "post-6",
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "امی کہتی تھیں وقت ضائع مت کرو",
-      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: امی کہتی تھیں وقت ضائع مت کرو\n\nوہ کہتی تھیں کہ میں وقت ضائع کر رہا ہوں۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
+      "hook": "چین انڈیا سرحدی تنازع: مسئلے کے حل میں رکاوٹ کیا ہے؟",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: چین انڈیا سرحدی تنازع: مسئلے کے حل میں رکاوٹ کیا ہے؟\n\nانڈیا اور چین دونوں ایشیا کی دو بڑی جوہری طاقتیں ہیں۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cqe9k71jlnk0o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/b423/live/510f2bb0-f63e-11f1-bbc1-63997c6f5d9c.jpg",
+      "source_url": "https://www.bbc.com/urdu/watch/c6n83j42d18po?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/03de/live/a1c6f0d0-f09c-11f1-99a1-253766e7ad8b.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
         "#Geopolitics",
         "#Global"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-17T22:49:05.953878+05:00"
+      "status": "ready"
     },
     {
       "id": "post-7",
       "time_slot": "11:15 PM PKT",
       "category": "تاریخ، ادب و مثبت فکر",
       "format": "single",
-      "hook": "آئی پی ایل کی تاریخ کی مہنگی ترین نیلامی",
-      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: آئی پی ایل کی تاریخ کی مہنگی ترین نیلامی\n\nوہ اب تک اپنے انٹرنیشنل کیریئر میں مجموعی طور 57 وکٹیں حاصل کر چکے ہیں۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
-      "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cwm254gy0x0ko?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4186/live/c7ae8b30-f954-11f1-a11e-7d1d67700488.jpg",
-      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-7.jpg",
+      "hook": "تاریخی پس منظر اور اخلاقی اقدار کا معاشرتی شعور میں کردار",
+      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: تاریخی پس منظر اور اخلاقی اقدار کا معاشرتی شعور میں کردار\n\nماضی کے تجربات سے سیکھ کر باوقار اور پرامن معاشرے کے قیام کی مشترکہ ذمہ داری ہم سب پر عائد ہوتی ہے۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
+      "source_name": "ڈیجیٹل ڈیسک",
+      "source_url": "https://www.dawnnews.tv",
+      "image_url": "",
+      "image_path": "",
       "hashtags": [
         "#History",
         "#Facts",
@@ -136,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-17T02:55:49.008299+05:00"
+  "email_sent_at": "2026-12-18T02:30:32.023877+05:00"
 }
