@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -8,19 +8,18 @@
       "time_slot": "08:30 AM PKT",
       "category": "قومی و ریاستی امور",
       "format": "single",
-      "hook": "مشرقی پاکستان سے آخری پرواز",
-      "text": "📢 اہم قومی پیش رفت: مشرقی پاکستان سے آخری پرواز\n\nمگر یہ پائلٹ قید نہیں، فرار چاہتے تھے۔\n\n💬 اس بڑے حکومتی فیصلے کے بارے میں آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
+      "hook": "سکون کی نیند نہیں سو پاتا",
+      "text": "📢 اہم قومی پیش رفت: سکون کی نیند نہیں سو پاتا\n\nجب وہ پچھلے دروازے سے اندر داخل ہوئے تو گھر میں ان کی بیوی نزہت کی خون میں لت پت لاش پڑی تھی۔\n\n💬 اس بڑے حکومتی فیصلے کے بارے میں آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cjdrj45l1djo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/0b32/live/d93ddd90-d940-11f0-8795-699882bb8db2.png",
+      "source_url": "https://www.bbc.com/urdu/articles/c57422d3kgl4o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/f4a6/live/0e3a42c0-fa21-11f1-a380-ff5aea4ad335.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-1.jpg",
       "hashtags": [
         "#BreakingNews",
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-18T14:19:07.738789+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
@@ -45,12 +44,12 @@
       "time_slot": "02:00 PM PKT",
       "category": "ٹیکنالوجی و سائنس",
       "format": "single",
-      "hook": "جدید ڈیجیٹل دور کے تقاضے اور سائنسی ایجادات کا دائرہ کار وسیع",
-      "text": "🔬 سائنس اور ٹیکنالوجی کا نیا انقلاب: جدید ڈیجیٹل دور کے تقاضے اور سائنسی ایجادات کا دائرہ کار وسیع\n\nمعلومات تک فوری رسائی اور جدید ٹیکنالوجی کے استعمال سے روزمرہ زندگی کے مختلف شعبوں میں انقلابی تبدیلیاں آ رہی ہیں۔\n\n💬 کیا آپ روزمرہ زندگی میں اس جدید ٹیکنالوجی سے فائدہ اٹھاتے ہیں؟ کمنٹ کریں!\n\n#Technology #Science #Innovation",
-      "source_name": "ڈیجیٹل ڈیسک",
-      "source_url": "https://www.dawnnews.tv",
-      "image_url": "",
-      "image_path": "",
+      "hook": "وہ اس کے لیے کچھ بھی کرنے کو تیار تھی",
+      "text": "🔬 سائنس اور ٹیکنالوجی کا نیا انقلاب: وہ اس کے لیے کچھ بھی کرنے کو تیار تھی\n\nبعد میں اس شخص کی شناخت روس کی سکیورٹی سروس ایف ایس بی کے ایک اہلکار کے طور پر ہوئی تھی۔\n\n💬 کیا آپ روزمرہ زندگی میں اس جدید ٹیکنالوجی سے فائدہ اٹھاتے ہیں؟ کمنٹ کریں!\n\n#Technology #Science #Innovation",
+      "source_name": "بی بی سی اردو",
+      "source_url": "https://www.bbc.com/urdu/articles/c67022wr8ejxo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/a96e/live/7b1588d0-f9e2-11f1-b3d4-d165ef0066c3.jpg",
+      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-3.jpg",
       "hashtags": [
         "#Technology",
         "#Science",
@@ -81,12 +80,12 @@
       "time_slot": "08:15 PM PKT",
       "category": "خصوصی جائزہ و تجزیہ",
       "format": "single",
-      "hook": "حنا جاوید قتل کیس: پراسیکیوٹر جنرل کا فیکٹ فائنڈنگ کمیٹی کی رپورٹ کی حمایت سے انکار",
-      "text": "⚠️ افسوسناک خبر: حنا جاوید قتل کیس: پراسیکیوٹر جنرل کا فیکٹ فائنڈنگ کمیٹی کی رپورٹ کی حمایت سے انکار\n\nCourtesy Sabah Bano Malik انتباہ: اس خبر میں کچھ ایسی تفصیلات ہیں جو قارئین کے لیے تکلیف دہ ہو سکتی ہیں۔\n\nانا للہ وانا الیہ راجعون۔\n\n#Exclusive #Investigation #Pakistan",
-      "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c39w9z40r429o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/2c4a/live/69d01220-f95b-11f1-a177-cdd300155b36.png",
-      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-5.jpg",
+      "hook": "قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ",
+      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ\n\nخطے کے بدلتے ہوئے حالات اور اندرونی چیلنجز کے پیش نظر جامع حکمت عملی ناگزیر قرار دی گئی ہے۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
+      "source_name": "ڈیجیٹل ڈیسک",
+      "source_url": "https://www.dawnnews.tv",
+      "image_url": "",
+      "image_path": "",
       "hashtags": [
         "#Exclusive",
         "#Investigation",
@@ -99,11 +98,11 @@
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "چین انڈیا سرحدی تنازع: مسئلے کے حل میں رکاوٹ کیا ہے؟",
-      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: چین انڈیا سرحدی تنازع: مسئلے کے حل میں رکاوٹ کیا ہے؟\n\nانڈیا اور چین دونوں ایشیا کی دو بڑی جوہری طاقتیں ہیں۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
+      "hook": "ایران میں پیدا ہونے والی سابق موساد ایجنٹ اسرائیل کی نائب وزیر خارجہ کیسے بنیں؟",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: ایران میں پیدا ہونے والی سابق موساد ایجنٹ اسرائیل کی نائب وزیر خارجہ کیسے بنیں؟\n\nشریفیاں باچار سنہ 1982 میں تہران میں پیدا ہوئیں اور ان کا نام نازنین رکھا گیا۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/watch/c6n83j42d18po?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/03de/live/a1c6f0d0-f09c-11f1-99a1-253766e7ad8b.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cw33ggp7ernxo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/6926/live/9397eb90-face-11f1-8681-e74b0f3b9c42.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
@@ -117,12 +116,12 @@
       "time_slot": "11:15 PM PKT",
       "category": "تاریخ، ادب و مثبت فکر",
       "format": "single",
-      "hook": "تاریخی پس منظر اور اخلاقی اقدار کا معاشرتی شعور میں کردار",
-      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: تاریخی پس منظر اور اخلاقی اقدار کا معاشرتی شعور میں کردار\n\nماضی کے تجربات سے سیکھ کر باوقار اور پرامن معاشرے کے قیام کی مشترکہ ذمہ داری ہم سب پر عائد ہوتی ہے۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
-      "source_name": "ڈیجیٹل ڈیسک",
-      "source_url": "https://www.dawnnews.tv",
-      "image_url": "",
-      "image_path": "",
+      "hook": "دنیا بھر میں عوامی نشریاتی اداروں کے اخراجات کیسے پورے کیے جاتے ہیں؟",
+      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: دنیا بھر میں عوامی نشریاتی اداروں کے اخراجات کیسے پورے کیے جاتے ہیں؟\n\nعوامی نشریاتی اداروں سے عام طور پر مراد ایسے ادارے ہیں جو سیاسی مداخلت اور تجارتی دباؤ سے آزاد ہوں۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#History #Facts #Inspiration",
+      "source_name": "بی بی سی اردو",
+      "source_url": "https://www.bbc.com/urdu/articles/cm70226pk17go?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/c03f/live/da0c0b60-f948-11f1-a177-cdd300155b36.jpg",
+      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-7.jpg",
       "hashtags": [
         "#History",
         "#Facts",
@@ -131,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-18T02:30:32.023877+05:00"
+  "email_sent_at": "2026-12-19T00:15:25.738997+05:00"
 }
