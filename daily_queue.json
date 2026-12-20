@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -8,30 +8,29 @@
       "time_slot": "08:30 AM PKT",
       "category": "قومی و ریاستی امور",
       "format": "single",
-      "hook": "بدامنی اور شورش، پاکستان اہم معدنیات کے منصوبوں کو کیسے آگے بڑھائے گا؟",
-      "text": "📢 اہم قومی پیش رفت: بدامنی اور شورش، پاکستان اہم معدنیات کے منصوبوں کو کیسے آگے بڑھائے گا؟\n\n💬 اس بڑے حکومتی فیصلے کے بارے میں آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
+      "hook": "پاکستان نے ایران کے صوبے سیستان و بلوچستان میں چار شہریوں کی ہلاکت کی تصدیق کر دی",
+      "text": "⚠️ افسوسناک خبر: پاکستان نے ایران کے صوبے سیستان و بلوچستان میں چار شہریوں کی ہلاکت کی تصدیق کر دی\n\nحزب اللہ کے حامیوں کی جانب سے حکومت کے خلاف احتجاج شروع ہونے کے بعد یہ پہلا موقع ہے کہ کسی شخص کی ہلاکت ہوئی ہے۔\n\nانا للہ وانا الیہ راجعون۔\n\n#BreakingNews #Pakistan #Trending",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/watch/cxyvdv7r1083o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4fc8/live/27b85740-fb94-11f1-a1d8-b3d45388d01f.jpg",
+      "source_url": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/f8f8/live/45b8f900-fc8b-11f1-83aa-1be806eb3ef7.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-1.jpg",
       "hashtags": [
         "#BreakingNews",
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-20T23:49:55.948388+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
       "time_slot": "11:30 AM PKT",
       "category": "معیشت و فنانس",
       "format": "single",
-      "hook": "2029 تک خواب سے بیدار مت ہوں",
-      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: 2029 تک خواب سے بیدار مت ہوں\n\nانھوں نے یہ بھی کہا کہ اگر ضرورت پڑی تو وہ اس پیشکش کا باضابطہ معاہدہ بھی بھیج سکتے ہیں۔\n\n💬 کیا ملکی معیشت درست سمت میں جا رہی ہے یا بوجھ عوام پر ہی پڑے گا؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
+      "hook": "ایران جنگ اور اربوں ڈالر کی تجارت",
+      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: ایران جنگ اور اربوں ڈالر کی تجارت\n\nایران متحدہ عرب امارات کا پڑوسی ملک اور خطے کی اہم طاقتوں میں سے ایک ہے۔\n\n💬 کیا ملکی معیشت درست سمت میں جا رہی ہے یا بوجھ عوام پر ہی پڑے گا؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cr7822yg5vqgo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/14ce/live/836decc0-fb54-11f1-8179-a9cbd7e1acc8.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cm62p2ynz668o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/0c23/live/60218800-fba2-11f1-b462-6bbda1ac84cb.png",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-2.jpg",
       "hashtags": [
         "#Economy",
@@ -63,12 +62,12 @@
       "time_slot": "05:30 PM PKT",
       "category": "کھیل و قومی ایتھلیٹس",
       "format": "single",
-      "hook": "کھیلوں کے میدان سے اہم اپ ڈیٹ: قومی کھلاڑیوں کی کارکردگی کا جائزہ",
-      "text": "🔥 کھیل کے میدان سے بڑی خبر: کھیلوں کے میدان سے اہم اپ ڈیٹ: قومی کھلاڑیوں کی کارکردگی کا جائزہ\n\nکھلاڑیوں کے لیے بین الاقوامی سطح پر مسابقتی مواقع اور آئندہ میچز کے لیے خصوصی حکمت عملی تیار کر لی گئی ہے۔\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
-      "source_name": "ڈیجیٹل ڈیسک",
-      "source_url": "https://www.dawnnews.tv",
-      "image_url": "",
-      "image_path": "",
+      "hook": "ٹریوس ہیڈ کا ایک سال فرنچائز کرکٹ نہ کھیلنے کا فیصلہ",
+      "text": "🔥 کھیل کے میدان سے بڑی خبر: ٹریوس ہیڈ کا ایک سال فرنچائز کرکٹ نہ کھیلنے کا فیصلہ\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
+      "source_name": "بی بی سی اردو",
+      "source_url": "https://www.bbc.com/urdu/articles/cqy776k1v5zjo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/1f03/live/2a0f5c30-fc7c-11f1-a601-dfcf3c550564.jpg",
+      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-4.jpg",
       "hashtags": [
         "#Cricket",
         "#PSL",
@@ -81,12 +80,12 @@
       "time_slot": "08:15 PM PKT",
       "category": "خصوصی جائزہ و تجزیہ",
       "format": "single",
-      "hook": "قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ",
-      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ\n\nخطے کے بدلتے ہوئے حالات اور اندرونی چیلنجز کے پیش نظر جامع حکمت عملی ناگزیر قرار دی گئی ہے۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
-      "source_name": "ڈیجیٹل ڈیسک",
-      "source_url": "https://www.dawnnews.tv",
-      "image_url": "",
-      "image_path": "",
+      "hook": "جنسی استحصال میں ملوث گروہوں نے متاثرین کو اپنی قبریں خود کھودنے پر مجبور کیا",
+      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: جنسی استحصال میں ملوث گروہوں نے متاثرین کو اپنی قبریں خود کھودنے پر مجبور کیا\n\nانتباہ: اس مضمون میں پریشان کن تفصیلات شامل ہیں۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
+      "source_name": "بی بی سی اردو",
+      "source_url": "https://www.bbc.com/urdu/articles/cq7424jewv8yo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/8fcc/live/32b3aaf0-fb35-11f1-876a-434c2f79affa.jpg",
+      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-5.jpg",
       "hashtags": [
         "#Exclusive",
         "#Investigation",
@@ -99,11 +98,11 @@
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "یمن کے حوثی جنگجوؤں کا سعودی عرب کے تین بجلی گھروں کو نشانہ بنانے کا دعویٰ",
-      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: یمن کے حوثی جنگجوؤں کا سعودی عرب کے تین بجلی گھروں کو نشانہ بنانے کا دعویٰ\n\nیمن کے حوثی جنگجوؤں نے سعودی عرب کے علاقے جازان میں تین بجلی گھروں کو نشانہ بنانے کا دعویٰ کیا ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
+      "hook": "ایرانی حملوں سے بچنے کے لیے امریکی فوجیوں کو خلیجی ممالک کے ہوٹلوں میں چھپانے",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: ایرانی حملوں سے بچنے کے لیے امریکی فوجیوں کو خلیجی ممالک کے ہوٹلوں میں چھپانے\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4336/live/0b757a50-fbca-11f1-9370-d5018922a27d.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/c8zx9x5106qko?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/3e6a/live/e66dce40-fb99-11f1-8302-9b61f58a6458.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
@@ -117,11 +116,11 @@
       "time_slot": "11:15 PM PKT",
       "category": "تاریخ، ادب و مثبت فکر",
       "format": "single",
-      "hook": "فوجی فرٹیلائزر 25 سال پرانے ٹیکس تنازع میں اپنی سرکاری ملکیت ثابت کیوں نہ کر سکی؟",
-      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: فوجی فرٹیلائزر 25 سال پرانے ٹیکس تنازع میں اپنی سرکاری ملکیت ثابت کیوں نہ کر سکی؟\n\n2025 میں فوجی فرٹیلائزر کی مجموعی مالیت کا تخمینہ 5_90 ارب ڈالر لگایا گیا تھا۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
+      "hook": "حضرت عیسیٰ اس جگہ کے مالک ہیں",
+      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: حضرت عیسیٰ اس جگہ کے مالک ہیں\n\nگذشتہ چند برسوں کے دوران برازیل کے شہر ریو ڈی جنیرو میں منشیات کی ضبطگی کے واقعات میں ایک بات بار بار سامنے آئی ہے۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cxyvdd4999g9o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/53fe/live/d9325cb0-f9d6-11f1-830b-53a5094f355f.png",
+      "source_url": "https://www.bbc.com/urdu/articles/cwn8332zd1yjo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/d9db/live/02c8f4c0-c1f4-11ef-a2ca-e99d0c9a24e3.png",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-7.jpg",
       "hashtags": [
         "#History",
@@ -131,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-20T02:21:12.520230+05:00"
+  "email_sent_at": "2026-12-21T03:25:54.595994+05:00"
 }
