@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -8,38 +8,36 @@
       "time_slot": "08:30 AM PKT",
       "category": "قومی و ریاستی امور",
       "format": "single",
-      "hook": "پاکستان نے ایران کے صوبے سیستان و بلوچستان میں چار شہریوں کی ہلاکت کی تصدیق کر دی",
-      "text": "⚠️ افسوسناک خبر: پاکستان نے ایران کے صوبے سیستان و بلوچستان میں چار شہریوں کی ہلاکت کی تصدیق کر دی\n\nحزب اللہ کے حامیوں کی جانب سے حکومت کے خلاف احتجاج شروع ہونے کے بعد یہ پہلا موقع ہے کہ کسی شخص کی ہلاکت ہوئی ہے۔\n\nانا للہ وانا الیہ راجعون۔\n\n#BreakingNews #Pakistan #Trending",
+      "hook": "کسان یا مسلح درانداز؟ اسلام آباد اور دلی کے درمیان قصور سرحد پر پاکستانی شہری",
+      "text": "📢 اہم قومی پیش رفت: کسان یا مسلح درانداز؟ اسلام آباد اور دلی کے درمیان قصور سرحد پر پاکستانی شہری\n\n💬 اس بڑے حکومتی فیصلے کے بارے میں آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/f8f8/live/45b8f900-fc8b-11f1-83aa-1be806eb3ef7.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cmlyy9l75zx0o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/3023/live/3ced4070-fcf3-11f1-9308-65af1c7aca11.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-1.jpg",
       "hashtags": [
         "#BreakingNews",
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-21T15:10:28.860241+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
       "time_slot": "11:30 AM PKT",
       "category": "معیشت و فنانس",
       "format": "single",
-      "hook": "ایران جنگ اور اربوں ڈالر کی تجارت",
-      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: ایران جنگ اور اربوں ڈالر کی تجارت\n\nایران متحدہ عرب امارات کا پڑوسی ملک اور خطے کی اہم طاقتوں میں سے ایک ہے۔\n\n💬 کیا ملکی معیشت درست سمت میں جا رہی ہے یا بوجھ عوام پر ہی پڑے گا؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
+      "hook": "اوکاڑہ کی سدرہ قاسم اور ایٹمز",
+      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: اوکاڑہ کی سدرہ قاسم اور ایٹمز\n\nسدرہ نے اپنے خاندان کی توقعات کے برعکس ایک مختلف راستہ اختیار کیا۔\n\n💬 کیا ملکی معیشت درست سمت میں جا رہی ہے یا بوجھ عوام پر ہی پڑے گا؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cm62p2ynz668o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/0c23/live/60218800-fba2-11f1-b462-6bbda1ac84cb.png",
+      "source_url": "https://www.bbc.com/urdu/articles/c9p8333826kyo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/307f/live/88650dc0-fad8-11f1-9a3b-5d1eca5dc5f4.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-2.jpg",
       "hashtags": [
         "#Economy",
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-21T20:19:05.131670+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
@@ -57,38 +55,36 @@
         "#Science",
         "#Innovation"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-21T20:49:05.710084+05:00"
+      "status": "ready"
     },
     {
       "id": "post-4",
       "time_slot": "05:30 PM PKT",
       "category": "کھیل و قومی ایتھلیٹس",
       "format": "single",
-      "hook": "ٹریوس ہیڈ کا ایک سال فرنچائز کرکٹ نہ کھیلنے کا فیصلہ",
-      "text": "🔥 کھیل کے میدان سے بڑی خبر: ٹریوس ہیڈ کا ایک سال فرنچائز کرکٹ نہ کھیلنے کا فیصلہ\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
+      "hook": "میرے لیے اپنے معاہدوں کی پاسداری کرنا اہم ہے",
+      "text": "🔥 کھیل کے میدان سے بڑی خبر: میرے لیے اپنے معاہدوں کی پاسداری کرنا اہم ہے\n\nاس لیے میرے خیال میں، ذاتی طور پر میرے لیے اب بھی اپنے معاہدوں کی پاسداری کرنا اہم ہے۔\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
       "source_name": "بی بی سی اردو",
       "source_url": "https://www.bbc.com/urdu/articles/cqy776k1v5zjo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/1f03/live/2a0f5c30-fc7c-11f1-a601-dfcf3c550564.jpg",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/db7d/live/d84153d0-fd35-11f1-83aa-1be806eb3ef7.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-4.jpg",
       "hashtags": [
         "#Cricket",
         "#PSL",
         "#PakistanCricket"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-21T21:19:04.870368+05:00"
+      "status": "ready"
     },
     {
       "id": "post-5",
       "time_slot": "08:15 PM PKT",
       "category": "خصوصی جائزہ و تجزیہ",
       "format": "single",
-      "hook": "جنسی استحصال میں ملوث گروہوں نے متاثرین کو اپنی قبریں خود کھودنے پر مجبور کیا",
-      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: جنسی استحصال میں ملوث گروہوں نے متاثرین کو اپنی قبریں خود کھودنے پر مجبور کیا\n\nانتباہ: اس مضمون میں پریشان کن تفصیلات شامل ہیں۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
+      "hook": "شبِ یلدا: سال کی طویل ترین رات جس میں ایرانی حافظ شیرازی کی شاعری سے مستقبل کا حال",
+      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: شبِ یلدا: سال کی طویل ترین رات جس میں ایرانی حافظ شیرازی کی شاعری سے مستقبل کا حال\n\nیہ شبِ یلدا ہے، جسے شبِ چلہ بھی کہا جاتا ہے۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cq7424jewv8yo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/8fcc/live/32b3aaf0-fb35-11f1-876a-434c2f79affa.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cwr77re27rmlo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/2af3/live/4104f450-fd2f-11f1-bbf3-2f61110603a9.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-5.jpg",
       "hashtags": [
         "#Exclusive",
@@ -102,11 +98,11 @@
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "ایرانی حملوں سے بچنے کے لیے امریکی فوجیوں کو خلیجی ممالک کے ہوٹلوں میں چھپانے",
-      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: ایرانی حملوں سے بچنے کے لیے امریکی فوجیوں کو خلیجی ممالک کے ہوٹلوں میں چھپانے\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
+      "hook": "چین انڈیا سرحدی تنازع: مسئلے کے حل میں رکاوٹ کیا ہے؟",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: چین انڈیا سرحدی تنازع: مسئلے کے حل میں رکاوٹ کیا ہے؟\n\nانڈیا اور چین دونوں ایشیا کی دو بڑی جوہری طاقتیں ہیں۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c8zx9x5106qko?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/3e6a/live/e66dce40-fb99-11f1-8302-9b61f58a6458.jpg",
+      "source_url": "https://www.bbc.com/urdu/watch/c6n83j42d18po?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/03de/live/a1c6f0d0-f09c-11f1-99a1-253766e7ad8b.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
@@ -120,11 +116,11 @@
       "time_slot": "11:15 PM PKT",
       "category": "تاریخ، ادب و مثبت فکر",
       "format": "single",
-      "hook": "حضرت عیسیٰ اس جگہ کے مالک ہیں",
-      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: حضرت عیسیٰ اس جگہ کے مالک ہیں\n\nگذشتہ چند برسوں کے دوران برازیل کے شہر ریو ڈی جنیرو میں منشیات کی ضبطگی کے واقعات میں ایک بات بار بار سامنے آئی ہے۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
+      "hook": "ریشماں کی لمبی جدائی سے چھلڑے چھلڑے وال تک",
+      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: ریشماں کی لمبی جدائی سے چھلڑے چھلڑے وال تک\n\nہم نے سیاسی پابندیوں کے باوجود کئی دہائیوں سے برقرار اس مشترکہ ورثے کی جڑوں اور مستقبل کے امکانات کو سمجھنے کی کوشش کی۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cwn8332zd1yjo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/d9db/live/02c8f4c0-c1f4-11ef-a2ca-e99d0c9a24e3.png",
+      "source_url": "https://www.bbc.com/urdu/articles/c5rmmweg2wpko?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/3922/live/6b6145f0-fc7b-11f1-a601-dfcf3c550564.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-7.jpg",
       "hashtags": [
         "#History",
@@ -134,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-21T03:25:54.595994+05:00"
+  "email_sent_at": "2026-12-22T00:26:39.774995+05:00"
 }
