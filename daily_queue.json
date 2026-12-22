@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -8,38 +8,36 @@
       "time_slot": "08:30 AM PKT",
       "category": "قومی و ریاستی امور",
       "format": "single",
-      "hook": "کسان یا مسلح درانداز؟ اسلام آباد اور دلی کے درمیان قصور سرحد پر پاکستانی شہری",
-      "text": "📢 اہم قومی پیش رفت: کسان یا مسلح درانداز؟ اسلام آباد اور دلی کے درمیان قصور سرحد پر پاکستانی شہری\n\n💬 اس بڑے حکومتی فیصلے کے بارے میں آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
+      "hook": "قصور سرحد پر پاکستانی شہری کی ہلاکت کا تنازع اور انڈین بی ایس ایف کا بیان",
+      "text": "⚠️ افسوسناک خبر: قصور سرحد پر پاکستانی شہری کی ہلاکت کا تنازع اور انڈین بی ایس ایف کا بیان\n\nبی ایس ایف نے مبینہ طور پر برآمد ہونے والے سامان کی تصاویر بھی جاری کی ہیں۔\n\nانا للہ وانا الیہ راجعون۔ اللہ تعالیٰ مرحومین کے درجات بلند فرمائے۔\n\n#BreakingNews #Pakistan #Trending",
       "source_name": "بی بی سی اردو",
       "source_url": "https://www.bbc.com/urdu/articles/cmlyy9l75zx0o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/3023/live/3ced4070-fcf3-11f1-9308-65af1c7aca11.jpg",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/9dae/live/48d75180-fdb3-11f1-be4f-9f71e6ccfbe5.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-1.jpg",
       "hashtags": [
         "#BreakingNews",
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-22T20:21:37.066596+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
       "time_slot": "11:30 AM PKT",
       "category": "معیشت و فنانس",
       "format": "single",
-      "hook": "اوکاڑہ کی سدرہ قاسم اور ایٹمز",
-      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: اوکاڑہ کی سدرہ قاسم اور ایٹمز\n\nسدرہ نے اپنے خاندان کی توقعات کے برعکس ایک مختلف راستہ اختیار کیا۔\n\n💬 کیا ملکی معیشت درست سمت میں جا رہی ہے یا بوجھ عوام پر ہی پڑے گا؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
+      "hook": "صرف 1800 ڈالر اور ایک لیپ ٹاپ سے فلم بنائی جسے ایک ارب سے زیادہ بار دیکھا گیا",
+      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: صرف 1800 ڈالر اور ایک لیپ ٹاپ سے فلم بنائی جسے ایک ارب سے زیادہ بار دیکھا گیا\n\n💬 کیا ملکی معیشت درست سمت میں جا رہی ہے یا بوجھ عوام پر ہی پڑے گا؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c9p8333826kyo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/307f/live/88650dc0-fad8-11f1-9a3b-5d1eca5dc5f4.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cwm22nq68dzyo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/dd1f/live/9e641080-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-2.jpg",
       "hashtags": [
         "#Economy",
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-22T21:49:04.934982+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
@@ -64,11 +62,11 @@
       "time_slot": "05:30 PM PKT",
       "category": "کھیل و قومی ایتھلیٹس",
       "format": "single",
-      "hook": "میرے لیے اپنے معاہدوں کی پاسداری کرنا اہم ہے",
-      "text": "🔥 کھیل کے میدان سے بڑی خبر: میرے لیے اپنے معاہدوں کی پاسداری کرنا اہم ہے\n\nاس لیے میرے خیال میں، ذاتی طور پر میرے لیے اب بھی اپنے معاہدوں کی پاسداری کرنا اہم ہے۔\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
+      "hook": "پی ایس ایل اور آئی پی ایل کی ٹیموں کا ایک دوسرے پر طنز",
+      "text": "🏏 کرکٹ کی دنیا میں دھماکہ: پی ایس ایل اور آئی پی ایل کی ٹیموں کا ایک دوسرے پر طنز\n\n💬 کیا آپ اس فیصلے کے حق میں ہیں یا سخت مخالف ہیں؟ کمنٹ میں کھل کر بتائیں!\n\n#Cricket #PSL #PakistanCricket",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cqy776k1v5zjo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/db7d/live/d84153d0-fd35-11f1-83aa-1be806eb3ef7.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/crvggd8nzg7lo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/da81/live/67654160-fdf5-11f1-aeca-836e7cd560a6.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-4.jpg",
       "hashtags": [
         "#Cricket",
@@ -100,11 +98,11 @@
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "چین انڈیا سرحدی تنازع: مسئلے کے حل میں رکاوٹ کیا ہے؟",
-      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: چین انڈیا سرحدی تنازع: مسئلے کے حل میں رکاوٹ کیا ہے؟\n\nانڈیا اور چین دونوں ایشیا کی دو بڑی جوہری طاقتیں ہیں۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
+      "hook": "ایران ہتھیار ڈالنا یا معاہدہ کرنا چاہتا ہے",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: ایران ہتھیار ڈالنا یا معاہدہ کرنا چاہتا ہے\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/watch/c6n83j42d18po?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/03de/live/a1c6f0d0-f09c-11f1-99a1-253766e7ad8b.jpg",
+      "source_url": "https://www.bbc.co.uk/urdu/live/cwlyyn64jkjmt?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/167d/live/2e80baf0-fe3b-11f1-956f-bf3173795f07.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
@@ -118,11 +116,11 @@
       "time_slot": "11:15 PM PKT",
       "category": "تاریخ، ادب و مثبت فکر",
       "format": "single",
-      "hook": "ریشماں کی لمبی جدائی سے چھلڑے چھلڑے وال تک",
-      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: ریشماں کی لمبی جدائی سے چھلڑے چھلڑے وال تک\n\nہم نے سیاسی پابندیوں کے باوجود کئی دہائیوں سے برقرار اس مشترکہ ورثے کی جڑوں اور مستقبل کے امکانات کو سمجھنے کی کوشش کی۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
+      "hook": "بدامنی اور شورش، پاکستان اہم معدنیات کے منصوبوں کو کیسے آگے بڑھائے گا؟",
+      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: بدامنی اور شورش، پاکستان اہم معدنیات کے منصوبوں کو کیسے آگے بڑھائے گا؟\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c5rmmweg2wpko?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/3922/live/6b6145f0-fc7b-11f1-a601-dfcf3c550564.jpg",
+      "source_url": "https://www.bbc.com/urdu/watch/cxyvdv7r1083o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4fc8/live/27b85740-fb94-11f1-a1d8-b3d45388d01f.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-7.jpg",
       "hashtags": [
         "#History",
@@ -132,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-22T00:26:39.774995+05:00"
+  "email_sent_at": "2026-12-23T02:59:30.281267+05:00"
 }
