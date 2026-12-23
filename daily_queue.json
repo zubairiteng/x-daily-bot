@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -8,19 +8,18 @@
       "time_slot": "08:30 AM PKT",
       "category": "قومی و ریاستی امور",
       "format": "single",
-      "hook": "قصور سرحد پر پاکستانی شہری کی ہلاکت کا تنازع اور انڈین بی ایس ایف کا بیان",
-      "text": "⚠️ افسوسناک خبر: قصور سرحد پر پاکستانی شہری کی ہلاکت کا تنازع اور انڈین بی ایس ایف کا بیان\n\nبی ایس ایف نے مبینہ طور پر برآمد ہونے والے سامان کی تصاویر بھی جاری کی ہیں۔\n\nانا للہ وانا الیہ راجعون۔ اللہ تعالیٰ مرحومین کے درجات بلند فرمائے۔\n\n#BreakingNews #Pakistan #Trending",
+      "hook": "ایران میں ورکشاپ میں فائرنگ",
+      "text": "📢 اہم قومی پیش رفت: ایران میں ورکشاپ میں فائرنگ\n\nجبکہ دو زخمی افراد ایران میں ہی زیرِ علاج ہیں۔\n\n💬 اس بڑے حکومتی فیصلے کے بارے میں آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cmlyy9l75zx0o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/9dae/live/48d75180-fdb3-11f1-be4f-9f71e6ccfbe5.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cr0qqzzp9wqjo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/446a/live/cb118990-fdb8-11f1-b462-6bbda1ac84cb.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-1.jpg",
       "hashtags": [
         "#BreakingNews",
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-23T20:51:19.613772+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
@@ -38,8 +37,7 @@
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-23T23:19:05.374857+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
@@ -64,11 +62,11 @@
       "time_slot": "05:30 PM PKT",
       "category": "کھیل و قومی ایتھلیٹس",
       "format": "single",
-      "hook": "پی ایس ایل اور آئی پی ایل کی ٹیموں کا ایک دوسرے پر طنز",
-      "text": "🏏 کرکٹ کی دنیا میں دھماکہ: پی ایس ایل اور آئی پی ایل کی ٹیموں کا ایک دوسرے پر طنز\n\n💬 کیا آپ اس فیصلے کے حق میں ہیں یا سخت مخالف ہیں؟ کمنٹ میں کھل کر بتائیں!\n\n#Cricket #PSL #PakistanCricket",
+      "hook": "پی ایس ایل میں مقامی کھلاڑیوں کے معاوضوں سے متعلق بیان پر حارث رؤف کی وضاحت",
+      "text": "🏏 کرکٹ کی دنیا میں دھماکہ: پی ایس ایل میں مقامی کھلاڑیوں کے معاوضوں سے متعلق بیان پر حارث رؤف کی وضاحت\n\nپی ایس ایل میں غیر ملکی کھلاڑیوں کے بھاری مالیت کے معاہدوں پر حارث رؤف کا بیان تنازعے کی زد میں آ گیا۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/crvggd8nzg7lo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/da81/live/67654160-fdf5-11f1-aeca-836e7cd560a6.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/ckj0046g5439o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/8252/live/bfa5b0d0-fec7-11f1-9636-1b6afc693e7b.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-4.jpg",
       "hashtags": [
         "#Cricket",
@@ -82,11 +80,11 @@
       "time_slot": "08:15 PM PKT",
       "category": "خصوصی جائزہ و تجزیہ",
       "format": "single",
-      "hook": "شبِ یلدا: سال کی طویل ترین رات جس میں ایرانی حافظ شیرازی کی شاعری سے مستقبل کا حال",
-      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: شبِ یلدا: سال کی طویل ترین رات جس میں ایرانی حافظ شیرازی کی شاعری سے مستقبل کا حال\n\nیہ شبِ یلدا ہے، جسے شبِ چلہ بھی کہا جاتا ہے۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
+      "hook": "ٹریکر، سگنل جیمر اور چاپ شاپس",
+      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: ٹریکر، سگنل جیمر اور چاپ شاپس\n\nچوری شدہ گاڑیاں دبئی بھجوائی جاتی تھیں، جہاں سے انھیں انڈیا، پاکستان اور سنگاپور بھیجا جاتا تھا۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cwr77re27rmlo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/2af3/live/4104f450-fd2f-11f1-bbf3-2f61110603a9.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cm9qqv5q9nzjo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/e2da/live/ccbde0f0-fe2f-11f1-a896-2bc67ff33f80.png",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-5.jpg",
       "hashtags": [
         "#Exclusive",
@@ -100,11 +98,11 @@
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "ایران ہتھیار ڈالنا یا معاہدہ کرنا چاہتا ہے",
-      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: ایران ہتھیار ڈالنا یا معاہدہ کرنا چاہتا ہے\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
+      "hook": "افغانستان میں پاکستانی فضائی حملوں پر انڈیا کا مذمتی بیان",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: افغانستان میں پاکستانی فضائی حملوں پر انڈیا کا مذمتی بیان\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.co.uk/urdu/live/cwlyyn64jkjmt?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/167d/live/2e80baf0-fe3b-11f1-956f-bf3173795f07.jpg",
+      "source_url": "https://www.bbc.co.uk/urdu/live/cxnvvdp9zn5dt?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/9461/live/b2ee6900-fee9-11f1-b9c5-a5d8fb8034de.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
@@ -118,11 +116,11 @@
       "time_slot": "11:15 PM PKT",
       "category": "تاریخ، ادب و مثبت فکر",
       "format": "single",
-      "hook": "بدامنی اور شورش، پاکستان اہم معدنیات کے منصوبوں کو کیسے آگے بڑھائے گا؟",
-      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: بدامنی اور شورش، پاکستان اہم معدنیات کے منصوبوں کو کیسے آگے بڑھائے گا؟\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
+      "hook": "حضرت علی نے اسلامی دنیا کا دارالخلافہ مدینہ سے کوفہ کیوں منتقل کیا؟",
+      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: حضرت علی نے اسلامی دنیا کا دارالخلافہ مدینہ سے کوفہ کیوں منتقل کیا؟\n\nنوٹ: یہ تحریر پر پہلی بار 2 اپريل 2024 کو شائع ہوئی تھی جسے آج دوبارہ پیش کیا جا رہا ہے۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/watch/cxyvdv7r1083o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4fc8/live/27b85740-fb94-11f1-a1d8-b3d45388d01f.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/c0d374v7l4ro?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/461c/live/c1e2e060-f0a7-11ee-b0e1-b9dd5ac46984.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-7.jpg",
       "hashtags": [
         "#History",
@@ -132,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-23T02:59:30.281267+05:00"
+  "email_sent_at": "2026-12-24T03:58:54.270264+05:00"
 }
