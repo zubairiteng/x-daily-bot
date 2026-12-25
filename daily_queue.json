@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -8,57 +8,54 @@
       "time_slot": "08:30 AM PKT",
       "category": "قومی و ریاستی امور",
       "format": "single",
-      "hook": "راولپنڈی کے 23 سالہ لاپتہ نوجوان کی اسلام آباد سے بیگ میں بند لاش برآمد",
-      "text": "⚠️ افسوسناک خبر: راولپنڈی کے 23 سالہ لاپتہ نوجوان کی اسلام آباد سے بیگ میں بند لاش برآمد\n\nانتباہ: اس رپورٹ میں جرم کی تفصیلات شامل ہیں جو قارئین کے لیے تکلیف کا باعث ہو سکتی ہیں۔\n\nانا للہ وانا الیہ راجعون۔\n\n#BreakingNews #Pakistan #Trending",
+      "hook": "دروازہ کھولا تو سامنے نقاب پوش مسلح افراد تھے",
+      "text": "📢 اہم قومی پیش رفت: دروازہ کھولا تو سامنے نقاب پوش مسلح افراد تھے\n\nجبکہ دو زخمی افراد ایران میں ہی زیرِ علاج ہیں۔\n\n💬 اس بڑے حکومتی فیصلے کے بارے میں آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/ck300p3ydqmvo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/8dc5/live/d7d67ac0-fefb-11f1-b2da-2b3f653cd9b4.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cr0qqzzp9wqjo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/446a/live/cb118990-fdb8-11f1-b462-6bbda1ac84cb.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-1.jpg",
       "hashtags": [
         "#BreakingNews",
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-25T14:19:06.726902+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
       "time_slot": "11:30 AM PKT",
       "category": "معیشت و فنانس",
       "format": "single",
-      "hook": "صرف 1800 ڈالر اور ایک لیپ ٹاپ سے فلم بنائی جسے ایک ارب سے زیادہ بار دیکھا گیا",
-      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: صرف 1800 ڈالر اور ایک لیپ ٹاپ سے فلم بنائی جسے ایک ارب سے زیادہ بار دیکھا گیا\n\n💬 کیا ملکی معیشت درست سمت میں جا رہی ہے یا بوجھ عوام پر ہی پڑے گا؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
+      "hook": "بانیِ پاکستان نے وکالت، سٹاک مارکیٹ اور پراپرٹی میں سرمایہ کاری سے دولت کیسے کمائی",
+      "text": "💰 عوام کے لیے بڑی خوشخبری: بانیِ پاکستان نے وکالت، سٹاک مارکیٹ اور پراپرٹی میں سرمایہ کاری سے دولت کیسے کمائی\n\nآج کی کرنسی کی قدر کے مطابق یہ رقم کروڑوں میں بنتی ہے۔\n\n💬 کیا اس سے عام آدمی کو حقیقی معاشی ریلیف ملے گا؟ اپنی رائے بتائیں!\n\n#Economy #PakistanNews #Breaking",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cwm22nq68dzyo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/dd1f/live/9e641080-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/c50mmzpe473yo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/569b/live/016fe280-ffb1-11f1-8339-b1ccc0a8b0b9.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-2.jpg",
       "hashtags": [
         "#Economy",
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-25T18:02:38.318649+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
       "time_slot": "02:00 PM PKT",
       "category": "ٹیکنالوجی و سائنس",
       "format": "single",
-      "hook": "جدید ڈیجیٹل دور کے تقاضے اور سائنسی ایجادات کا دائرہ کار وسیع",
-      "text": "🔬 سائنس اور ٹیکنالوجی کا نیا انقلاب: جدید ڈیجیٹل دور کے تقاضے اور سائنسی ایجادات کا دائرہ کار وسیع\n\nمعلومات تک فوری رسائی اور جدید ٹیکنالوجی کے استعمال سے روزمرہ زندگی کے مختلف شعبوں میں انقلابی تبدیلیاں آ رہی ہیں۔\n\n💬 کیا آپ روزمرہ زندگی میں اس جدید ٹیکنالوجی سے فائدہ اٹھاتے ہیں؟ کمنٹ کریں!\n\n#Technology #Science #Innovation",
-      "source_name": "ڈیجیٹل ڈیسک",
-      "source_url": "https://www.dawnnews.tv",
-      "image_url": "",
-      "image_path": "",
+      "hook": "صرف 1800 ڈالر اور ایک لیپ ٹاپ سے فلم بنائی جسے ایک ارب سے زیادہ بار دیکھا گیا",
+      "text": "🔬 سائنس اور ٹیکنالوجی کا نیا انقلاب: صرف 1800 ڈالر اور ایک لیپ ٹاپ سے فلم بنائی جسے ایک ارب سے زیادہ بار دیکھا گیا\n\n💬 کیا آپ روزمرہ زندگی میں اس جدید ٹیکنالوجی سے فائدہ اٹھاتے ہیں؟ کمنٹ کریں!\n\n#Technology #Science #Innovation",
+      "source_name": "بی بی سی اردو",
+      "source_url": "https://www.bbc.com/urdu/articles/cwm22nq68dzyo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/dd1f/live/9e641080-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
+      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-3.jpg",
       "hashtags": [
         "#Technology",
         "#Science",
         "#Innovation"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-25T18:19:16.783607+05:00"
+      "status": "ready"
     },
     {
       "id": "post-4",
@@ -76,38 +73,36 @@
         "#PSL",
         "#PakistanCricket"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-25T18:49:05.081754+05:00"
+      "status": "ready"
     },
     {
       "id": "post-5",
       "time_slot": "08:15 PM PKT",
       "category": "خصوصی جائزہ و تجزیہ",
       "format": "single",
-      "hook": "شبِ یلدا: سال کی طویل ترین رات جس میں ایرانی حافظ شیرازی کی شاعری سے مستقبل کا حال",
-      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: شبِ یلدا: سال کی طویل ترین رات جس میں ایرانی حافظ شیرازی کی شاعری سے مستقبل کا حال\n\nیہ شبِ یلدا ہے، جسے شبِ چلہ بھی کہا جاتا ہے۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
-      "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cwr77re27rmlo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/2af3/live/4104f450-fd2f-11f1-bbf3-2f61110603a9.jpg",
-      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-5.jpg",
+      "hook": "قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ",
+      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ\n\nخطے کے بدلتے ہوئے حالات اور اندرونی چیلنجز کے پیش نظر جامع حکمت عملی ناگزیر قرار دی گئی ہے۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
+      "source_name": "ڈیجیٹل ڈیسک",
+      "source_url": "https://www.dawnnews.tv",
+      "image_url": "",
+      "image_path": "",
       "hashtags": [
         "#Exclusive",
         "#Investigation",
         "#Pakistan"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-25T22:49:06.838580+05:00"
+      "status": "ready"
     },
     {
       "id": "post-6",
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "چین سے جے 10 لڑاکا طیارے خریدنے کا معاہدہ",
-      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: چین سے جے 10 لڑاکا طیارے خریدنے کا معاہدہ\n\nبنگلہ دیش کا کہنا ہے کہ چین سے جدید جے 10 سی ای لڑاکا طیاروں کی خریداری کے معاہدے پر دستخط ہو گئے ہیں۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
+      "hook": "جے 10 بمقابلہ انڈین رفال: بنگلہ دیش کی جانب سے چینی لڑاکا طیاروں کی خریداری پر انڈیا",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: جے 10 بمقابلہ انڈین رفال: بنگلہ دیش کی جانب سے چینی لڑاکا طیاروں کی خریداری پر انڈیا\n\nسنہ 2024 میں شیخ حسینہ کے بنگلہ دیش چھوڑنے کے بعد سے انڈیا اور بنگلہ دیش کے تعلقات کشیدہ ہیں۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
       "source_url": "https://www.bbc.com/urdu/articles/crp33nyvgwzwo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/5aab/live/0c19f530-ff8f-11f1-9dfe-497ae87e6995.jpg",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/a697/live/1310bb70-003f-11f2-974c-a18694a40568.png",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
@@ -121,11 +116,11 @@
       "time_slot": "11:15 PM PKT",
       "category": "تاریخ، ادب و مثبت فکر",
       "format": "single",
-      "hook": "بدامنی اور شورش، پاکستان اہم معدنیات کے منصوبوں کو کیسے آگے بڑھائے گا؟",
-      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: بدامنی اور شورش، پاکستان اہم معدنیات کے منصوبوں کو کیسے آگے بڑھائے گا؟\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
+      "hook": "مجھے ایسا لگتا تھا جیسے میں کسی کی ملکیت ہوں",
+      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: مجھے ایسا لگتا تھا جیسے میں کسی کی ملکیت ہوں\n\nان کے مطابق ان کے سابق ساتھی نے ان پر دباؤ ڈال کر ان کے چہرے اور پورے جسم پر تقریباً 250 ٹیٹو بنوائے تھے۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/watch/cxyvdv7r1083o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4fc8/live/27b85740-fb94-11f1-a1d8-b3d45388d01f.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cjx227ze4l4xo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/a0d5/live/660d6430-d9f3-11f1-a701-fddedf244c16.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-7.jpg",
       "hashtags": [
         "#History",
@@ -135,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-25T04:15:05.097704+05:00"
+  "email_sent_at": "2026-12-26T00:51:17.865200+05:00"
 }
