@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -8,19 +8,18 @@
       "time_slot": "08:30 AM PKT",
       "category": "قومی و ریاستی امور",
       "format": "single",
-      "hook": "اسلام آباد میں الجزیرہ کا دفتر بند",
-      "text": "📢 اہم قومی پیش رفت: اسلام آباد میں الجزیرہ کا دفتر بند\n\nالجزیرہ نیٹ ورک نے حکام سے مطالبہ کیا ہے کہ وہ یہ فیصلہ واپس لیں اور اس کے میڈیا پلیٹ فارمز پر عائد پابندیاں ختم کریں۔\n\n💬 اس بڑے حکومتی فیصلے کے بارے میں آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
+      "hook": "پاکستان کے مطالبات ناقابلِ قبول اور ناقابلِ عمل",
+      "text": "📢 اہم قومی پیش رفت: پاکستان کے مطالبات ناقابلِ قبول اور ناقابلِ عمل\n\nانھوں نے پاکستان کے اندر ایک چھوٹے سے حلقے پر ’مصنوعی بحران‘ پیدا کرنے کا الزام عائد کرتے ہوئے کہا کہ افغانستان اپنے دفاع کے لیے تیار ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c6d99xyzxpnyo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4068/live/ca3dd0b0-00eb-11f2-bc46-e99bb2363155.jpg",
+      "source_url": "https://www.bbc.co.uk/urdu/live/cqe88dey36g3t?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/913b/live/9c939050-0212-11f2-b462-6bbda1ac84cb.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-1.jpg",
       "hashtags": [
         "#BreakingNews",
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-27T17:19:06.210760+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
@@ -38,8 +37,7 @@
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-27T20:49:05.534779+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
@@ -57,19 +55,18 @@
         "#Science",
         "#Innovation"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-27T22:54:15.297745+05:00"
+      "status": "ready"
     },
     {
       "id": "post-4",
       "time_slot": "05:30 PM PKT",
       "category": "کھیل و قومی ایتھلیٹس",
       "format": "single",
-      "hook": "میچ فکس نہ کیا تو سنگین نتائج ہوں گے",
-      "text": "🔥 کھیل کے میدان سے بڑی خبر: میچ فکس نہ کیا تو سنگین نتائج ہوں گے\n\nبعد میں معلوم ہوا کہ ذوالقرنین حیدر اچانک لندن پہنچ گئے ہیں اور انھوں نے وہاں پناہ کی درخواست بھی دے دی ہے۔\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
+      "hook": "مودی سے ملاقات کے بعد انڈین کرکٹر محمد شامی کی بی جے پی کی اتحادی جماعت میں شمولیت",
+      "text": "🔥 کھیل کے میدان سے بڑی خبر: مودی سے ملاقات کے بعد انڈین کرکٹر محمد شامی کی بی جے پی کی اتحادی جماعت میں شمولیت\n\nاس بارے میں سوچنے کے لیے ابھی وقت ہے۔\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c3y00ngp8zrjo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/5988/live/03d352a0-00dd-11f2-957f-57ef3ec74a16.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cwx22lpedll2o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/f159/live/0da14330-01d9-11f2-b488-ff1f5519e1dd.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-4.jpg",
       "hashtags": [
         "#Cricket",
@@ -83,12 +80,12 @@
       "time_slot": "08:15 PM PKT",
       "category": "خصوصی جائزہ و تجزیہ",
       "format": "single",
-      "hook": "عین وقت پر نشست کی تبدیلی اور عجیب مذاق",
-      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: عین وقت پر نشست کی تبدیلی اور عجیب مذاق\n\nاس طیارے میں 77 افراد سوار تھے، جن میں سے 71 ہلاک ہوئے جبکہ صرف چھ افراد زندہ بچ سکے۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
-      "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c6e990088zk1o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/9029/live/6947fec0-eaa7-11f1-9541-edfa153772c7.jpg",
-      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-5.jpg",
+      "hook": "قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ",
+      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ\n\nخطے کے بدلتے ہوئے حالات اور اندرونی چیلنجز کے پیش نظر جامع حکمت عملی ناگزیر قرار دی گئی ہے۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
+      "source_name": "ڈیجیٹل ڈیسک",
+      "source_url": "https://www.dawnnews.tv",
+      "image_url": "",
+      "image_path": "",
       "hashtags": [
         "#Exclusive",
         "#Investigation",
@@ -133,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-27T01:27:10.959732+05:00"
+  "email_sent_at": "2026-12-28T00:08:58.048480+05:00"
 }
