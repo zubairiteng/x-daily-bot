@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -8,38 +8,36 @@
       "time_slot": "08:30 AM PKT",
       "category": "قومی و ریاستی امور",
       "format": "single",
-      "hook": "پاکستان کے مطالبات ناقابلِ قبول اور ناقابلِ عمل",
-      "text": "📢 اہم قومی پیش رفت: پاکستان کے مطالبات ناقابلِ قبول اور ناقابلِ عمل\n\nانھوں نے پاکستان کے اندر ایک چھوٹے سے حلقے پر ’مصنوعی بحران‘ پیدا کرنے کا الزام عائد کرتے ہوئے کہا کہ افغانستان اپنے دفاع کے لیے تیار ہے۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
+      "hook": "پاکستانی لڑکا انڈین لڑکیوں کے دل چُرا رہا ہے",
+      "text": "📢 اہم قومی پیش رفت: پاکستانی لڑکا انڈین لڑکیوں کے دل چُرا رہا ہے\n\nاس کی ایک وجہ ہمسایہ ملک انڈیا میں مقبولیت کے ساتھ ساتھ اس پر پابندی اور مخالفت بھی ہیں۔\n\n💬 اس بڑے حکومتی فیصلے کے بارے میں آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.co.uk/urdu/live/cqe88dey36g3t?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/913b/live/9c939050-0212-11f2-b462-6bbda1ac84cb.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cmkggyrdd010o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4928/live/70671130-0287-11f2-a653-03741b38f2e3.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-1.jpg",
       "hashtags": [
         "#BreakingNews",
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-28T10:19:07.373128+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
       "time_slot": "11:30 AM PKT",
       "category": "معیشت و فنانس",
       "format": "single",
-      "hook": "صرف 1800 ڈالر اور ایک لیپ ٹاپ سے فلم بنائی جسے ایک ارب سے زیادہ بار دیکھا گیا",
-      "text": "⚠️ عوام ہوشیار رہیں! معاشی الرٹ: صرف 1800 ڈالر اور ایک لیپ ٹاپ سے فلم بنائی جسے ایک ارب سے زیادہ بار دیکھا گیا\n\n💬 کیا ملکی معیشت درست سمت میں جا رہی ہے یا بوجھ عوام پر ہی پڑے گا؟ کمنٹ کریں!\n\n#Economy #PakistanNews #Breaking",
+      "hook": "بانیِ پاکستان نے وکالت، سٹاک مارکیٹ اور پراپرٹی میں سرمایہ کاری سے دولت کیسے کمائی",
+      "text": "💰 عوام کے لیے بڑی خوشخبری: بانیِ پاکستان نے وکالت، سٹاک مارکیٹ اور پراپرٹی میں سرمایہ کاری سے دولت کیسے کمائی\n\nآج کی کرنسی کی قدر کے مطابق یہ رقم کروڑوں میں بنتی ہے۔\n\n💬 کیا اس سے عام آدمی کو حقیقی معاشی ریلیف ملے گا؟ اپنی رائے بتائیں!\n\n#Economy #PakistanNews #Breaking",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cwm22nq68dzyo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/dd1f/live/9e641080-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/c50mmzpe473yo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/569b/live/016fe280-ffb1-11f1-8339-b1ccc0a8b0b9.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-2.jpg",
       "hashtags": [
         "#Economy",
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-28T13:51:33.459805+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
@@ -57,19 +55,18 @@
         "#Science",
         "#Innovation"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-28T14:19:07.223127+05:00"
+      "status": "ready"
     },
     {
       "id": "post-4",
       "time_slot": "05:30 PM PKT",
       "category": "کھیل و قومی ایتھلیٹس",
       "format": "single",
-      "hook": "مودی سے ملاقات کے بعد انڈین کرکٹر محمد شامی کی بی جے پی کی اتحادی جماعت میں شمولیت",
-      "text": "🔥 کھیل کے میدان سے بڑی خبر: مودی سے ملاقات کے بعد انڈین کرکٹر محمد شامی کی بی جے پی کی اتحادی جماعت میں شمولیت\n\nاس بارے میں سوچنے کے لیے ابھی وقت ہے۔\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
+      "hook": "انگلش بورڈ کو خود نقصانات کا سامنا ہے",
+      "text": "🔥 کھیل کے میدان سے بڑی خبر: انگلش بورڈ کو خود نقصانات کا سامنا ہے\n\nان کے مطابق وہ سمجھ سکتے ہیں کہ رچرڈ گولڈ کیوں الجھن کا شکار ہیں اور وہ ان کے ساتھ اپنے تجربات کا تبادلہ کرنے کو تیار ہیں۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cwx22lpedll2o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/f159/live/0da14330-01d9-11f2-b488-ff1f5519e1dd.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/ckj0046g5439o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/ec1d/live/232a5100-02a2-11f2-842d-97e6dbca8917.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-4.jpg",
       "hashtags": [
         "#Cricket",
@@ -101,11 +98,11 @@
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "دروازہ کھولا تو سامنے نقاب پوش مسلح افراد تھے",
-      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: دروازہ کھولا تو سامنے نقاب پوش مسلح افراد تھے\n\nجبکہ دو زخمی افراد ایران میں ہی زیرِ علاج ہیں۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
+      "hook": "امریکہ کی کیوبا پر بمباری",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: امریکہ کی کیوبا پر بمباری\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cr0qqzzp9wqjo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/446a/live/cb118990-fdb8-11f1-b462-6bbda1ac84cb.jpg",
+      "source_url": "https://www.bbc.co.uk/urdu/live/cwx2251l0yr4t?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7348/live/43c55eb0-02d3-11f2-abcf-c1c05d62fe1b.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
@@ -133,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-28T00:08:58.048480+05:00"
+  "email_sent_at": "2026-12-29T00:03:49.843153+05:00"
 }
