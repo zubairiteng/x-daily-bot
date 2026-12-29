@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -8,19 +8,18 @@
       "time_slot": "08:30 AM PKT",
       "category": "قومی و ریاستی امور",
       "format": "single",
-      "hook": "پاکستانی لڑکا انڈین لڑکیوں کے دل چُرا رہا ہے",
-      "text": "📢 اہم قومی پیش رفت: پاکستانی لڑکا انڈین لڑکیوں کے دل چُرا رہا ہے\n\nاس کی ایک وجہ ہمسایہ ملک انڈیا میں مقبولیت کے ساتھ ساتھ اس پر پابندی اور مخالفت بھی ہیں۔\n\n💬 اس بڑے حکومتی فیصلے کے بارے میں آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
+      "hook": "دروازہ کھولا تو سامنے نقاب پوش مسلح افراد تھے",
+      "text": "📢 اہم قومی پیش رفت: دروازہ کھولا تو سامنے نقاب پوش مسلح افراد تھے\n\nجبکہ دو زخمی افراد ایران میں ہی زیرِ علاج ہیں۔\n\n💬 اس بڑے حکومتی فیصلے کے بارے میں آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cmkggyrdd010o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4928/live/70671130-0287-11f2-a653-03741b38f2e3.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cr0qqzzp9wqjo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/446a/live/cb118990-fdb8-11f1-b462-6bbda1ac84cb.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-1.jpg",
       "hashtags": [
         "#BreakingNews",
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-29T12:49:07.992719+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
@@ -38,39 +37,37 @@
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-29T13:19:10.075052+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
       "time_slot": "02:00 PM PKT",
       "category": "ٹیکنالوجی و سائنس",
       "format": "single",
-      "hook": "دنیا بھر میں سائبر حملے، پاکستانی بینکوں میں رکھا آپ کا پیسہ کتنا محفوظ؟",
-      "text": "🔬 سائنس اور ٹیکنالوجی کا نیا انقلاب: دنیا بھر میں سائبر حملے، پاکستانی بینکوں میں رکھا آپ کا پیسہ کتنا محفوظ؟\n\nپاکستان سے برطانیہ اور امریکہ سے جاپان تک سائبر حملوں کی خبریں سامنے آ رہی ہیں۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Technology #Science #Innovation",
+      "hook": "پاکستان میں ایزی پیسہ، جاز کیش سمیت کئی بینکنگ ایپس کی سروسز متاثر، صارفین پریشان",
+      "text": "🚀 دلی کے ایوانوں میں کھلبلی: پاکستان میں ایزی پیسہ، جاز کیش سمیت کئی بینکنگ ایپس کی سروسز متاثر، صارفین پریشان\n\nایزی پیسہ اور جاز کیش سمیت متعدد سروسز متاثر ہونے کے بعد سائبر حملوں کے خدشات بھی سامنے آئے ہیں۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Technology #Science #Innovation",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/watch/cmy553l2xz6xo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/f837/live/ed0c5170-0122-11f2-b462-6bbda1ac84cb.png",
+      "source_url": "https://www.bbc.com/urdu/articles/cwlyy633vqyvo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/c923/live/53e72f90-039f-11f2-ac2c-63cc85dabc94.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-3.jpg",
       "hashtags": [
         "#Technology",
         "#Science",
         "#Innovation"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-29T15:03:05.697691+05:00"
+      "status": "ready"
     },
     {
       "id": "post-4",
       "time_slot": "05:30 PM PKT",
       "category": "کھیل و قومی ایتھلیٹس",
       "format": "single",
-      "hook": "انگلش بورڈ کو خود نقصانات کا سامنا ہے",
-      "text": "🔥 کھیل کے میدان سے بڑی خبر: انگلش بورڈ کو خود نقصانات کا سامنا ہے\n\nان کے مطابق وہ سمجھ سکتے ہیں کہ رچرڈ گولڈ کیوں الجھن کا شکار ہیں اور وہ ان کے ساتھ اپنے تجربات کا تبادلہ کرنے کو تیار ہیں۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
-      "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/ckj0046g5439o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/ec1d/live/232a5100-02a2-11f2-842d-97e6dbca8917.jpg",
-      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-4.jpg",
+      "hook": "کھیلوں کے میدان سے اہم اپ ڈیٹ: قومی کھلاڑیوں کی کارکردگی کا جائزہ",
+      "text": "🔥 کھیل کے میدان سے بڑی خبر: کھیلوں کے میدان سے اہم اپ ڈیٹ: قومی کھلاڑیوں کی کارکردگی کا جائزہ\n\nکھلاڑیوں کے لیے بین الاقوامی سطح پر مسابقتی مواقع اور آئندہ میچز کے لیے خصوصی حکمت عملی تیار کر لی گئی ہے۔\n\n💬 قومی ٹیم کی موجودہ حکمت عملی پر آپ کا کیا مؤقف ہے؟ کمنٹ کریں!\n\n#Cricket #PSL #PakistanCricket",
+      "source_name": "ڈیجیٹل ڈیسک",
+      "source_url": "https://www.dawnnews.tv",
+      "image_url": "",
+      "image_path": "",
       "hashtags": [
         "#Cricket",
         "#PSL",
@@ -101,11 +98,11 @@
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "امریکہ کی کیوبا پر بمباری",
-      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: امریکہ کی کیوبا پر بمباری\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
+      "hook": "یہ ایرانی شاہد ڈرونز جیسے دکھائی دیتے ہیں",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: یہ ایرانی شاہد ڈرونز جیسے دکھائی دیتے ہیں\n\nامریکہ نے پیر کی صبح کیوبا کے دارالحکومت ہوانا میں فوجی تنصیبات کو فضائی حملوں کا نشانہ بنایا ہے۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.co.uk/urdu/live/cwx2251l0yr4t?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7348/live/43c55eb0-02d3-11f2-abcf-c1c05d62fe1b.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cqzeednr76njo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/505f/live/5971c840-0376-11f2-bee4-d9097f1e3b0d.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
@@ -119,11 +116,11 @@
       "time_slot": "11:15 PM PKT",
       "category": "تاریخ، ادب و مثبت فکر",
       "format": "single",
-      "hook": "بدامنی اور شورش، پاکستان اہم معدنیات کے منصوبوں کو کیسے آگے بڑھائے گا؟",
-      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: بدامنی اور شورش، پاکستان اہم معدنیات کے منصوبوں کو کیسے آگے بڑھائے گا؟\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
+      "hook": "دنیا کی سب سے مشہور پینٹنگ مونا لیزا چُرانے والا مزدور جو دو سال تک اسے فروخت ہی نہ",
+      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: دنیا کی سب سے مشہور پینٹنگ مونا لیزا چُرانے والا مزدور جو دو سال تک اسے فروخت ہی نہ\n\nاس واقعے کو اس وقت تک فن پاروں کی چوری کا سب سے بڑا واقعہ قرار دیا گیا تھا۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/watch/cxyvdv7r1083o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4fc8/live/27b85740-fb94-11f1-a1d8-b3d45388d01f.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/ckd664g79n9vo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/1e77/live/16388ac0-0220-11f2-857b-116d6e26972c.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-7.jpg",
       "hashtags": [
         "#History",
@@ -133,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-29T00:03:49.843153+05:00"
+  "email_sent_at": "2026-12-30T02:33:10.587977+05:00"
 }
