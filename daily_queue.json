@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -8,19 +8,18 @@
       "time_slot": "08:30 AM PKT",
       "category": "قومی و ریاستی امور",
       "format": "single",
-      "hook": "دروازہ کھولا تو سامنے نقاب پوش مسلح افراد تھے",
-      "text": "📢 اہم قومی پیش رفت: دروازہ کھولا تو سامنے نقاب پوش مسلح افراد تھے\n\nجبکہ دو زخمی افراد ایران میں ہی زیرِ علاج ہیں۔\n\n💬 اس بڑے حکومتی فیصلے کے بارے میں آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
+      "hook": "اب اچھی خبریں آنا شروع ہو جائیں گی",
+      "text": "📢 اہم قومی پیش رفت: اب اچھی خبریں آنا شروع ہو جائیں گی\n\nواضح رہے کہ جی سی سی ممالک میں سعودی عرب، متحدہ عرب امارات، قطر ، کویت، عمان اور اردن شامل ہیں۔\n\n💬 اس بڑے حکومتی فیصلے کے بارے میں آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cr0qqzzp9wqjo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/446a/live/cb118990-fdb8-11f1-b462-6bbda1ac84cb.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/c6wyygzjkqx3o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/7224/live/dae0a780-041f-11f2-a84e-25f0ef83c790.png",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-1.jpg",
       "hashtags": [
         "#BreakingNews",
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-30T12:22:00.295990+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
@@ -46,7 +45,7 @@
       "category": "ٹیکنالوجی و سائنس",
       "format": "single",
       "hook": "پاکستان میں ایزی پیسہ، جاز کیش سمیت کئی بینکنگ ایپس کی سروسز متاثر، صارفین پریشان",
-      "text": "🚀 دلی کے ایوانوں میں کھلبلی: پاکستان میں ایزی پیسہ، جاز کیش سمیت کئی بینکنگ ایپس کی سروسز متاثر، صارفین پریشان\n\nایزی پیسہ اور جاز کیش سمیت متعدد سروسز متاثر ہونے کے بعد سائبر حملوں کے خدشات بھی سامنے آئے ہیں۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Technology #Science #Innovation",
+      "text": "🚀 دلی کے ایوانوں میں کھلبلی: پاکستان میں ایزی پیسہ، جاز کیش سمیت کئی بینکنگ ایپس کی سروسز متاثر، صارفین پریشان\n\n💬 کیا پاکستان اب اسپیس ٹیکنالوجی میں خطے کا لیڈر بن رہا ہے؟ اپنی رائے دیں!\n\n#Technology #Science #Innovation",
       "source_name": "بی بی سی اردو",
       "source_url": "https://www.bbc.com/urdu/articles/cwlyy633vqyvo?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/c923/live/53e72f90-039f-11f2-ac2c-63cc85dabc94.jpg",
@@ -81,12 +80,12 @@
       "time_slot": "08:15 PM PKT",
       "category": "خصوصی جائزہ و تجزیہ",
       "format": "single",
-      "hook": "قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ",
-      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: قومی اور علاقائی امور پر خصوصی تحقیقاتی جائزہ\n\nخطے کے بدلتے ہوئے حالات اور اندرونی چیلنجز کے پیش نظر جامع حکمت عملی ناگزیر قرار دی گئی ہے۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
-      "source_name": "ڈیجیٹل ڈیسک",
-      "source_url": "https://www.dawnnews.tv",
-      "image_url": "",
-      "image_path": "",
+      "hook": "جب ایئرپورٹ پر اداکار ذیشان ایوب سے پوچھا گیا کہ صرف مسلمانوں کے ساتھ کام کرتے",
+      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: جب ایئرپورٹ پر اداکار ذیشان ایوب سے پوچھا گیا کہ صرف مسلمانوں کے ساتھ کام کرتے\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
+      "source_name": "بی بی سی اردو",
+      "source_url": "https://www.bbc.com/urdu/articles/c8kggdg4pvkeo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/a0a4/live/6369c3f0-044f-11f2-b858-7d969661e661.jpg",
+      "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-5.jpg",
       "hashtags": [
         "#Exclusive",
         "#Investigation",
@@ -99,11 +98,11 @@
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "یہ ایرانی شاہد ڈرونز جیسے دکھائی دیتے ہیں",
-      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: یہ ایرانی شاہد ڈرونز جیسے دکھائی دیتے ہیں\n\nامریکہ نے پیر کی صبح کیوبا کے دارالحکومت ہوانا میں فوجی تنصیبات کو فضائی حملوں کا نشانہ بنایا ہے۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
+      "hook": "امریکہ کا کیوبا پر حملہ، ہم اب تک کیا جانتے ہیں؟",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: امریکہ کا کیوبا پر حملہ، ہم اب تک کیا جانتے ہیں؟\n\nایران اور روس نے امریکی حملے کی مذمت کی ہے۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cqzeednr76njo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/505f/live/5971c840-0376-11f2-bee4-d9097f1e3b0d.jpg",
+      "source_url": "https://www.bbc.com/urdu/watch/c6x22rlmj4mgo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/5711/live/4badeb50-02fc-11f2-996e-cb8d17a9da07.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
@@ -117,11 +116,11 @@
       "time_slot": "11:15 PM PKT",
       "category": "تاریخ، ادب و مثبت فکر",
       "format": "single",
-      "hook": "دنیا کی سب سے مشہور پینٹنگ مونا لیزا چُرانے والا مزدور جو دو سال تک اسے فروخت ہی نہ",
-      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: دنیا کی سب سے مشہور پینٹنگ مونا لیزا چُرانے والا مزدور جو دو سال تک اسے فروخت ہی نہ\n\nاس واقعے کو اس وقت تک فن پاروں کی چوری کا سب سے بڑا واقعہ قرار دیا گیا تھا۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
+      "hook": "ایرانی میزائلوں سے متاثر دنیا کے محفوظ شہر کی کہانی جسے جنگ کا حصہ نہیں بننا تھا",
+      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: ایرانی میزائلوں سے متاثر دنیا کے محفوظ شہر کی کہانی جسے جنگ کا حصہ نہیں بننا تھا\n\nاس جنگ سے پہلے کی شام، دبئی کی ایک عام شام کی طرح شروع ہوئی تھی۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/ckd664g79n9vo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/1e77/live/16388ac0-0220-11f2-857b-116d6e26972c.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/ck7vvzl2v0vdo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4622/live/60d0b380-0394-11f2-83aa-1be806eb3ef7.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-7.jpg",
       "hashtags": [
         "#History",
@@ -131,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-30T02:33:10.587977+05:00"
+  "email_sent_at": "2026-12-31T03:06:45.826553+05:00"
 }
