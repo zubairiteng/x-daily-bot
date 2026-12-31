@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -19,46 +19,43 @@
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-31T10:19:06.654518+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
       "time_slot": "11:30 AM PKT",
       "category": "معیشت و فنانس",
       "format": "single",
-      "hook": "بانیِ پاکستان نے وکالت، سٹاک مارکیٹ اور پراپرٹی میں سرمایہ کاری سے دولت کیسے کمائی",
-      "text": "💰 عوام کے لیے بڑی خوشخبری: بانیِ پاکستان نے وکالت، سٹاک مارکیٹ اور پراپرٹی میں سرمایہ کاری سے دولت کیسے کمائی\n\nآج کی کرنسی کی قدر کے مطابق یہ رقم کروڑوں میں بنتی ہے۔\n\n💬 کیا اس سے عام آدمی کو حقیقی معاشی ریلیف ملے گا؟ اپنی رائے بتائیں!\n\n#Economy #PakistanNews #Breaking",
+      "hook": "چینی سرمایہ کار کی شہباز شریف سے اپیل",
+      "text": "💰 عوام کے لیے بڑی خوشخبری: چینی سرمایہ کار کی شہباز شریف سے اپیل\n\nاس نے متنبہ کیا ہے کہ غیر ضروری تاخیر کی وجہ سے مقامی ورکرز کے روزگار متاثر ہو سکتے ہیں۔\n\n💬 کیا اس سے عام آدمی کو حقیقی معاشی ریلیف ملے گا؟ اپنی رائے بتائیں!\n\n#Economy #PakistanNews #Breaking",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c50mmzpe473yo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/569b/live/016fe280-ffb1-11f1-8339-b1ccc0a8b0b9.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cm8xx89g0480o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/cddd/live/ce0ef7d0-051b-11f2-8926-5b8e201ee494.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-2.jpg",
       "hashtags": [
         "#Economy",
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-31T12:20:12.713689+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
       "time_slot": "02:00 PM PKT",
       "category": "ٹیکنالوجی و سائنس",
       "format": "single",
-      "hook": "پاکستان میں ایزی پیسہ، جاز کیش سمیت کئی بینکنگ ایپس کی سروسز متاثر، صارفین پریشان",
-      "text": "🚀 دلی کے ایوانوں میں کھلبلی: پاکستان میں ایزی پیسہ، جاز کیش سمیت کئی بینکنگ ایپس کی سروسز متاثر، صارفین پریشان\n\n💬 کیا پاکستان اب اسپیس ٹیکنالوجی میں خطے کا لیڈر بن رہا ہے؟ اپنی رائے دیں!\n\n#Technology #Science #Innovation",
+      "hook": "دنیا بھر میں سائبر حملے، پاکستانی بینکوں میں رکھا آپ کا پیسہ کتنا محفوظ؟",
+      "text": "🔬 سائنس اور ٹیکنالوجی کا نیا انقلاب: دنیا بھر میں سائبر حملے، پاکستانی بینکوں میں رکھا آپ کا پیسہ کتنا محفوظ؟\n\nپاکستان سے برطانیہ اور امریکہ سے جاپان تک سائبر حملوں کی خبریں سامنے آ رہی ہیں۔\n\n💬 آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#Technology #Science #Innovation",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/cwlyy633vqyvo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/c923/live/53e72f90-039f-11f2-ac2c-63cc85dabc94.jpg",
+      "source_url": "https://www.bbc.com/urdu/watch/cmy553l2xz6xo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/f837/live/ed0c5170-0122-11f2-b462-6bbda1ac84cb.png",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-3.jpg",
       "hashtags": [
         "#Technology",
         "#Science",
         "#Innovation"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-31T15:39:34.141979+05:00"
+      "status": "ready"
     },
     {
       "id": "post-4",
@@ -76,27 +73,25 @@
         "#PSL",
         "#PakistanCricket"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-31T20:44:17.818717+05:00"
+      "status": "ready"
     },
     {
       "id": "post-5",
       "time_slot": "08:15 PM PKT",
       "category": "خصوصی جائزہ و تجزیہ",
       "format": "single",
-      "hook": "جب ایئرپورٹ پر اداکار ذیشان ایوب سے پوچھا گیا کہ صرف مسلمانوں کے ساتھ کام کرتے",
-      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: جب ایئرپورٹ پر اداکار ذیشان ایوب سے پوچھا گیا کہ صرف مسلمانوں کے ساتھ کام کرتے\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
+      "hook": "بڑھتی ہوئی فوجی طاقت، پاکستان کی حمایت اور انڈیا سے تعلقات",
+      "text": "😱 ہوشربا سچائی اور لرزہ خیز انکشاف: بڑھتی ہوئی فوجی طاقت، پاکستان کی حمایت اور انڈیا سے تعلقات\n\nرپورٹ میں پاکستان اور انڈیا کے ساتھ چین کے تعلقات کا بھی ذکر ہے۔\n\n💬 اس سنسنی خیز معاملے پر آپ کیا کہیں گے؟ اپنی رائے ضرور بتائیں!\n\n#Exclusive #Investigation #Pakistan",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c8kggdg4pvkeo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/a0a4/live/6369c3f0-044f-11f2-b858-7d969661e661.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/ckzdd3v25jn1o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/bd4d/live/25104db0-04d4-11f2-a95c-9f28714ffc97.png",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-5.jpg",
       "hashtags": [
         "#Exclusive",
         "#Investigation",
         "#Pakistan"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-31T22:49:06.871007+05:00"
+      "status": "ready"
     },
     {
       "id": "post-6",
@@ -114,8 +109,7 @@
         "#Geopolitics",
         "#Global"
       ],
-      "status": "posted",
-      "posted_at": "2026-12-31T23:47:36.804860+05:00"
+      "status": "ready"
     },
     {
       "id": "post-7",
@@ -136,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2026-12-31T03:06:45.826553+05:00"
+  "email_sent_at": "2027-01-01T02:33:13.108504+05:00"
 }
