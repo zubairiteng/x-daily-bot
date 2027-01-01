@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "status": "ready",
   "daily_target": 7,
   "posts": [
@@ -8,19 +8,18 @@
       "time_slot": "08:30 AM PKT",
       "category": "قومی و ریاستی امور",
       "format": "single",
-      "hook": "اب اچھی خبریں آنا شروع ہو جائیں گی",
-      "text": "📢 اہم قومی پیش رفت: اب اچھی خبریں آنا شروع ہو جائیں گی\n\nواضح رہے کہ جی سی سی ممالک میں سعودی عرب، متحدہ عرب امارات، قطر ، کویت، عمان اور اردن شامل ہیں۔\n\n💬 اس بڑے حکومتی فیصلے کے بارے میں آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
+      "hook": "کیا اسلام آباد کو کابل پالیسی بدلنا ہو گی؟",
+      "text": "📢 اہم قومی پیش رفت: کیا اسلام آباد کو کابل پالیسی بدلنا ہو گی؟\n\nپاکستانی حکومت اور افغان طالبان کے ان دعوؤں کی آزادانہ تصدیق کرنے سے قاصر ہے۔\n\n💬 اس بڑے حکومتی فیصلے کے بارے میں آپ کی کیا رائے ہے؟ کمنٹ کریں!\n\n#BreakingNews #Pakistan #Trending",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/c6wyygzjkqx3o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/7224/live/dae0a780-041f-11f2-a84e-25f0ef83c790.png",
+      "source_url": "https://www.bbc.com/urdu/articles/crwyy6w4xx82o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/dea0/live/f56e1440-0602-11f2-9482-1fe8b740ebf2.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-1.jpg",
       "hashtags": [
         "#BreakingNews",
         "#Pakistan",
         "#Trending"
       ],
-      "status": "posted",
-      "posted_at": "2027-01-01T13:19:07.231323+05:00"
+      "status": "ready"
     },
     {
       "id": "post-2",
@@ -38,8 +37,7 @@
         "#PakistanNews",
         "#Breaking"
       ],
-      "status": "posted",
-      "posted_at": "2027-01-01T13:23:09.753198+05:00"
+      "status": "ready"
     },
     {
       "id": "post-3",
@@ -57,8 +55,7 @@
         "#Science",
         "#Innovation"
       ],
-      "status": "posted",
-      "posted_at": "2027-01-01T15:12:41.880875+05:00"
+      "status": "ready"
     },
     {
       "id": "post-4",
@@ -76,8 +73,7 @@
         "#PSL",
         "#PakistanCricket"
       ],
-      "status": "posted",
-      "posted_at": "2027-01-01T21:49:07.666551+05:00"
+      "status": "ready"
     },
     {
       "id": "post-5",
@@ -95,38 +91,36 @@
         "#Investigation",
         "#Pakistan"
       ],
-      "status": "posted",
-      "posted_at": "2027-01-01T22:27:30.504829+05:00"
+      "status": "ready"
     },
     {
       "id": "post-6",
       "time_slot": "09:45 PM PKT",
       "category": "عالمی حالاتِ حاضرہ",
       "format": "single",
-      "hook": "امریکہ کا کیوبا پر حملہ، ہم اب تک کیا جانتے ہیں؟",
-      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: امریکہ کا کیوبا پر حملہ، ہم اب تک کیا جانتے ہیں؟\n\nایران اور روس نے امریکی حملے کی مذمت کی ہے۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
+      "hook": "امریکہ میں چینی گاڑیوں پر 2042 تک پابندی",
+      "text": "🌍 عالمی منظرنامے پر بڑی ہلچل: امریکہ میں چینی گاڑیوں پر 2042 تک پابندی\n\nیہ قانون امریکی قانون سازوں کی کئی ماہ سے جاری مہم کے بعد منظور کیا گیا ہے۔\n\n💬 کیا یہ پیش رفت خطے میں امن لائے گی یا نئی جنگ کا آغاز ہے؟ کمنٹ کریں!\n\n#WorldNews #Geopolitics #Global",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/watch/c6x22rlmj4mgo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/5711/live/4badeb50-02fc-11f2-996e-cb8d17a9da07.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/ckdddeqzlr7go?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-6.jpg",
       "hashtags": [
         "#WorldNews",
         "#Geopolitics",
         "#Global"
       ],
-      "status": "posted",
-      "posted_at": "2027-01-01T23:31:20.092853+05:00"
+      "status": "ready"
     },
     {
       "id": "post-7",
       "time_slot": "11:15 PM PKT",
       "category": "تاریخ، ادب و مثبت فکر",
       "format": "single",
-      "hook": "ایرانی میزائلوں سے متاثر دنیا کے محفوظ شہر کی کہانی جسے جنگ کا حصہ نہیں بننا تھا",
-      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: ایرانی میزائلوں سے متاثر دنیا کے محفوظ شہر کی کہانی جسے جنگ کا حصہ نہیں بننا تھا\n\nاس جنگ سے پہلے کی شام، دبئی کی ایک عام شام کی طرح شروع ہوئی تھی۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
+      "hook": "جوہری جنگ، ہنگامی ذخیرے کی ہدایات اور خطرناک وائرس",
+      "text": "✨ تاریخ کا سب سے بڑا سنسنی خیز راز: جوہری جنگ، ہنگامی ذخیرے کی ہدایات اور خطرناک وائرس\n\nیہ کہا جا سکتا ہے کہ 2026 وہ سال تھا جب دنیا کے خاتمے کا خدشہ عام گفتگو کا حصہ بن گیا۔\n\n💬 اس تاریخی حقیقت پر آپ کا کیا نقطہ نظر ہے؟\n\n#History #Facts #Inspiration",
       "source_name": "بی بی سی اردو",
-      "source_url": "https://www.bbc.com/urdu/articles/ck7vvzl2v0vdo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/4622/live/60d0b380-0394-11f2-83aa-1be806eb3ef7.jpg",
+      "source_url": "https://www.bbc.com/urdu/articles/cmr44n4dw1g2o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_urdu/1b7b/live/691f3d20-04ea-11f2-9514-49a7f04c362c.jpg",
       "image_path": "/home/runner/work/x-daily-bot/x-daily-bot/media_cache/post-7.jpg",
       "hashtags": [
         "#History",
@@ -136,5 +130,5 @@
       "status": "ready"
     }
   ],
-  "email_sent_at": "2027-01-01T02:33:13.108504+05:00"
+  "email_sent_at": "2027-01-02T04:40:46.581922+05:00"
 }
